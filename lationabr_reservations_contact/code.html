@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LATIONABAR | Reservations &amp; Contact</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#2d1604",
+                    "surface-container-lowest": "#050d22",
+                    "on-primary-fixed": "#001f28",
+                    "inverse-surface": "#dae2ff",
+                    "surface-bright": "#31394f",
+                    "deep-slate": "#1A1F2B",
+                    "background": "#0a1328",
+                    "on-secondary-container": "#342800",
+                    "on-surface-variant": "#c2c7ca",
+                    "surface-container-high": "#21293f",
+                    "primary-container": "#88a5b1",
+                    "error-container": "#93000a",
+                    "on-tertiary-container": "#4c311c",
+                    "surface-container-low": "#131b30",
+                    "surface-dim": "#0a1328",
+                    "on-primary": "#17343e",
+                    "on-primary-container": "#1e3b45",
+                    "on-secondary": "#3c2f00",
+                    "on-primary-fixed-variant": "#2f4b55",
+                    "secondary-fixed": "#ffe088",
+                    "tertiary": "#e9bea1",
+                    "terracotta-accent": "#A35C44",
+                    "surface": "#0a1328",
+                    "surface-variant": "#2c344b",
+                    "tertiary-fixed": "#ffdcc5",
+                    "surface-container": "#171f34",
+                    "surface-container-highest": "#2c344b",
+                    "tertiary-container": "#c0987d",
+                    "on-tertiary": "#452a16",
+                    "primary-fixed-dim": "#aecbd8",
+                    "on-secondary-fixed-variant": "#574500",
+                    "tertiary-fixed-dim": "#e9bea1",
+                    "soft-ivory": "#F8F8F8",
+                    "outline": "#8c9295",
+                    "inverse-on-surface": "#283046",
+                    "on-error": "#690005",
+                    "on-secondary-fixed": "#241a00",
+                    "secondary": "#e9c349",
+                    "inverse-primary": "#46626d",
+                    "on-surface": "#dae2ff",
+                    "error": "#ffb4ab",
+                    "on-background": "#dae2ff",
+                    "secondary-fixed-dim": "#e9c349",
+                    "primary-fixed": "#c9e7f4",
+                    "on-error-container": "#ffdad6",
+                    "surface-tint": "#aecbd8",
+                    "secondary-container": "#af8d11",
+                    "primary": "#aecbd8",
+                    "on-tertiary-fixed-variant": "#5e402a",
+                    "outline-variant": "#42484a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "unit": "8px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Montserrat"],
+                    "label-caps": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "300"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0a1328;
+            color: #dae2ff;
+        }
+        .glass-panel {
+            background: rgba(19, 27, 48, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        input, select, textarea {
+            background: transparent !important;
+            border-top: none !important;
+            border-left: none !important;
+            border-right: none !important;
+            border-bottom: 1px solid #42484a !important;
+            border-radius: 0 !important;
+            padding-left: 0 !important;
+            color: #dae2ff !important;
+        }
+        input:focus, select:focus, textarea:focus {
+            border-bottom-color: #e9c349 !important;
+            box-shadow: none !important;
+            outline: none !important;
+        }
+        .nav-drawer {
+            transform: translateX(-100%);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .nav-drawer.open {
+            transform: translateX(0);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface-dim/80 backdrop-blur-xl border-b border-outline-variant/30 flex justify-between items-center px-5 md:px-16 py-4">
+<button class="text-primary hover:opacity-70 transition-opacity" id="menu-toggle">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="text-headline-sm font-headline-sm tracking-widest text-secondary">LATIONABAR</div>
+<button class="text-label-caps font-label-caps text-primary border border-primary px-4 py-1.5 hover:bg-primary/10 transition-all uppercase">
+            BOOK
+        </button>
+</header>
+<!-- NavigationDrawer -->
+<nav class="fixed inset-y-0 left-0 w-80 z-[60] bg-surface-container-lowest shadow-2xl flex flex-col p-8 gap-6 nav-drawer border-r border-outline-variant/20" id="nav-drawer">
+<div class="flex justify-between items-center pb-8">
+<div class="text-headline-md font-headline-md text-secondary">LATIONABAR</div>
+<button class="text-on-surface-variant" id="close-menu">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-8">
+<a class="flex items-center gap-4 text-label-caps font-label-caps text-on-surface-variant pl-4 hover:bg-surface-variant/50 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span> HOME
+            </a>
+<a class="flex items-center gap-4 text-label-caps font-label-caps text-on-surface-variant pl-4 hover:bg-surface-variant/50 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="restaurant_menu">restaurant_menu</span> MENU
+            </a>
+<a class="flex items-center gap-4 text-label-caps font-label-caps text-on-surface-variant pl-4 hover:bg-surface-variant/50 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="local_bar">local_bar</span> DRINKS
+            </a>
+<a class="flex items-center gap-4 text-label-caps font-label-caps text-on-surface-variant pl-4 hover:bg-surface-variant/50 py-2 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span> GALLERY
+            </a>
+<a class="flex items-center gap-4 text-label-caps font-label-caps text-secondary font-bold border-l-2 border-secondary pl-4 py-2 translate-x-1 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span> RESERVATIONS
+            </a>
+</div>
+</nav>
+<div class="fixed inset-0 bg-black/60 z-[55] hidden backdrop-blur-sm" id="overlay"></div>
+<main class="mt-24">
+<!-- Hero Atmosphere Section -->
+<section class="px-5 md:px-16 mb-24">
+<div class="relative w-full h-[442px] md:h-[530px] overflow-hidden rounded-xl">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A cinematic, high-contrast photograph of the Lationabar Wrocław terrace at dusk. The scene captures white woven luxury chairs and sleek tables set with crystal glassware and Moët champagne buckets. Soft turquoise and warm amber lighting reflect off the water of the Oder river in the background, creating a sophisticated, atmospheric, and exclusive Latin-inspired luxury dining environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9y2tXr076UoyuFhB_0d-6K16we6E-VSO0-bx5uTvhAwmr71M5CNwceSEwyB4vNsR2-5sjPspYgIFo-c69sL8enEmmP1BUOjyr0nTJZCQKUaqTFRCbfqHicmDUl6A1xrbwMcjyiEtV9S1fvb_aeqMo_Jf5sOUt9U0iXkXPMXQYnYNZ_1bGssIcENkvVrX3sP7kTW93xFzj_LeepTEo2P8hXj1M73MjX-x6ARiPeB2sXk9sJ5eVXdK1HjzKRF-941hYpy7Ce-ccAdQ"/>
+<div class="absolute bottom-12 left-12 z-20">
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg mb-4 text-secondary italic">Reservations</h1>
+<p class="text-body-lg font-body-lg max-w-xl text-on-surface-variant">Secure your moment of slow luxury. Whether an intimate evening or a grand celebration, we curate every detail to perfection.</p>
+</div>
+</div>
+</section>
+<!-- Reservation & Contact Grid -->
+<section class="max-w-[1280px] mx-auto px-5 md:px-16 mb-[120px]">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Booking Form -->
+<div class="lg:col-span-7 glass-panel p-8 md:p-12 border border-outline-variant/20 rounded-xl">
+<h2 class="text-label-caps font-label-caps text-secondary mb-12 flex items-center gap-3">
+<span class="w-8 h-px bg-secondary"></span> SECURE A TABLE
+                    </h2>
+<form class="space-y-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="flex flex-col">
+<label class="text-label-caps font-label-caps text-on-surface-variant mb-2">DATE</label>
+<input class="w-full py-2" type="date"/>
+</div>
+<div class="flex flex-col">
+<label class="text-label-caps font-label-caps text-on-surface-variant mb-2">TIME</label>
+<select class="w-full py-2">
+<option>18:00</option>
+<option>19:00</option>
+<option>20:00</option>
+<option>21:00</option>
+<option>22:00</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="flex flex-col">
+<label class="text-label-caps font-label-caps text-on-surface-variant mb-2">GUESTS</label>
+<select class="w-full py-2">
+<option>1 Person</option>
+<option>2 People</option>
+<option>4 People</option>
+<option>6 People</option>
+<option>Private Event</option>
+</select>
+</div>
+<div class="flex flex-col">
+<label class="text-label-caps font-label-caps text-on-surface-variant mb-2">FULL NAME</label>
+<input class="w-full py-2" placeholder="Your Name" type="text"/>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="text-label-caps font-label-caps text-on-surface-variant mb-2">SPECIAL REQUESTS</label>
+<textarea class="w-full py-2" placeholder="Dietary requirements or special occasions..." rows="3"></textarea>
+</div>
+<button class="w-full py-5 border border-secondary text-label-caps font-label-caps text-secondary hover:bg-secondary hover:text-background transition-all duration-500 uppercase tracking-widest" type="submit">
+                            CONFIRM RESERVATION
+                        </button>
+</form>
+</div>
+<!-- Contact Details -->
+<div class="lg:col-span-5 space-y-16">
+<div>
+<h2 class="text-label-caps font-label-caps text-secondary mb-8 flex items-center gap-3">
+<span class="w-8 h-px bg-secondary"></span> CONTACT
+                        </h2>
+<div class="space-y-8">
+<div>
+<p class="text-label-caps font-label-caps text-on-surface-variant mb-2">ADDRESS</p>
+<p class="text-headline-sm font-headline-sm italic">Pomorska 1, Wrocław</p>
+</div>
+<div>
+<p class="text-label-caps font-label-caps text-on-surface-variant mb-2">PHONE</p>
+<p class="text-headline-sm font-headline-sm italic">+48 71 345 67 89</p>
+</div>
+<div>
+<p class="text-label-caps font-label-caps text-on-surface-variant mb-2">EMAIL</p>
+<p class="text-headline-sm font-headline-sm italic">ciao@lationabar.pl</p>
+</div>
+</div>
+</div>
+<!-- Map Placeholder -->
+<div class="relative w-full aspect-square md:aspect-video lg:aspect-square overflow-hidden rounded-xl border border-outline-variant/20 grayscale hover:grayscale-0 transition-all duration-700">
+<img class="w-full h-full object-cover" data-location="Wroclaw" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbaClket50YUmTkPZmutHwtD6clHHd23lwjNJddxaDzU687ID6lcX1M5CaVI_yIfoGMiPs2Tbvbbp2Y92hHffpN6GqcQu-wPTexN4XLzISIwpDYIgwZ31Y88gzpmJkEEn9H-EhGuicR9pdjAYbhvyh7oAA2ddTtbMQ9JkCDRMvfAMZd6FbZ0pLaUauq8QTUOE8BvFn4EglK_pqcqCQVGNapsrWOkMfQOHxgOTLub3lSDFcU5twnJujlR8-a9d856azKf9Yg1IM7Sw"/>
+<div class="absolute inset-0 bg-background/20 pointer-events-none"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<div class="w-4 h-4 bg-secondary rounded-full animate-ping absolute"></div>
+<div class="w-4 h-4 bg-secondary rounded-full relative shadow-[0_0_20px_rgba(233,195,73,0.8)]"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Teaser -->
+<section class="mb-[120px] px-5 md:px-16">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="order-2 md:order-1">
+<img class="w-full rounded-xl shadow-2xl" data-alt="A close-up, artistically composed shot of a luxury table setting at Lationabar. A white Moët &amp; Chandon champagne bucket filled with ice and a premium bottle sits in the foreground. In the center, a delicate arrangement of pink and white roses provides a soft contrast. Two elegant white champagne glasses and crystal-clear glassware catch the natural light, emphasizing a high-end, slow-luxury dining aesthetic with shallow depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5mXpqmjpXWABkmPf6StdwHzgzQ60OsihYPMXzBG8y0dhrddvIA9mCcubPV-RIqp1mPVma_CpFAgUNxEbv24T1B0vybn72Lu_P1OLQeXB68XopImsvYCfm9g9_fH7PCq_wj-Z_8_Fw3kRV90N6jhQlcnL6Fd95CjlR5sknKfib4lO_OA3lWU1Zy8uCVxb6nyEqpS71fZrMQnLr6hgotFxVzYc7ckSUsKvKpCPEC9H3uymhULRgWiseUCPMkENQub9GG7VsjiM1ES4"/>
+</div>
+<div class="order-1 md:order-2 md:pl-16">
+<h3 class="text-display-lg-mobile font-display-lg mb-6 text-secondary italic">A Sensory Escape</h3>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-8">Inspired by the rhythm of Latin hospitality and the refinement of European culture, we provide an oasis where every glass of wine tells a story.</p>
+<a class="text-label-caps font-label-caps text-secondary flex items-center gap-4 hover:gap-6 transition-all" href="#">
+                        EXPLORE OUR STORY <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-xl bg-surface-container-low border-t border-outline-variant/10 py-12 px-5 md:px-16 flex flex-col items-center text-center gap-8">
+<div class="text-headline-sm font-headline-sm text-secondary mb-4">LATIONABAR</div>
+<div class="flex flex-wrap justify-center gap-8 md:gap-12">
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all uppercase" href="#">Instagram</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all uppercase" href="#">Facebook</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all uppercase" href="#">Privacy Policy</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all uppercase" href="#">Contact</a>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant opacity-60">© 2024 LATIONABAR WROCŁAW. ALL RIGHTS RESERVED.</p>
+</footer>
+<!-- Persistent FAB -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-secondary text-background rounded-full shadow-lg flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-40">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+</button>
+<script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const closeMenu = document.getElementById('close-menu');
+        const navDrawer = document.getElementById('nav-drawer');
+        const overlay = document.getElementById('overlay');
+
+        function toggleMenu() {
+            navDrawer.classList.toggle('open');
+            overlay.classList.toggle('hidden');
+            document.body.classList.toggle('overflow-hidden');
+        }
+
+        menuToggle.addEventListener('click', toggleMenu);
+        closeMenu.addEventListener('click', toggleMenu);
+        overlay.addEventListener('click', toggleMenu);
+
+        // Simple form interaction
+        document.querySelectorAll('input, select, textarea').forEach(el => {
+            el.addEventListener('focus', () => {
+                el.previousElementSibling.style.color = '#e9c349';
+            });
+            el.addEventListener('blur', () => {
+                el.previousElementSibling.style.color = '#c2c7ca';
+            });
+        });
+    </script>
+</body></html>

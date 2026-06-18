@@ -1,0 +1,1441 @@
+<!DOCTYPE html>
+<html class="dark" lang="en" style="scroll-behavior:smooth">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LATIONABAR | Premium Latin Wine Bar – Wrocław</title>
+<meta name="description" content="LATIONABAR — Where Latin Soul Meets Wrocław's Heart. Premium wine, craft cocktails, elevated tapas & immersive atmosphere. Book your table today."/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#0a1328",
+          "surface": "#0a1328",
+          "surface-dim": "#0a1328",
+          "surface-container-lowest": "#050d22",
+          "surface-container-low": "#131b30",
+          "surface-container": "#171f34",
+          "surface-container-high": "#21293f",
+          "surface-container-highest": "#2c344b",
+          "surface-bright": "#31394f",
+          "surface-variant": "#2c344b",
+          "on-surface": "#dae2ff",
+          "on-surface-variant": "#c2c7ca",
+          "on-background": "#dae2ff",
+          "primary": "#aecbd8",
+          "primary-fixed": "#c9e7f4",
+          "primary-fixed-dim": "#aecbd8",
+          "primary-container": "#88a5b1",
+          "on-primary": "#17343e",
+          "on-primary-container": "#1e3b45",
+          "on-primary-fixed": "#001f28",
+          "on-primary-fixed-variant": "#2f4b55",
+          "inverse-primary": "#46626d",
+          "secondary": "#e9c349",
+          "secondary-fixed": "#ffe088",
+          "secondary-fixed-dim": "#e9c349",
+          "secondary-container": "#af8d11",
+          "on-secondary": "#3c2f00",
+          "on-secondary-container": "#342800",
+          "on-secondary-fixed": "#241a00",
+          "on-secondary-fixed-variant": "#574500",
+          "tertiary": "#e9bea1",
+          "tertiary-fixed": "#ffdcc5",
+          "tertiary-fixed-dim": "#e9bea1",
+          "tertiary-container": "#c0987d",
+          "on-tertiary": "#452a16",
+          "on-tertiary-container": "#4c311c",
+          "on-tertiary-fixed": "#2d1604",
+          "on-tertiary-fixed-variant": "#5e402a",
+          "terracotta-accent": "#A35C44",
+          "deep-slate": "#1A1F2B",
+          "soft-ivory": "#F8F8F8",
+          "outline": "#8c9295",
+          "outline-variant": "#42484a",
+          "inverse-surface": "#dae2ff",
+          "inverse-on-surface": "#283046",
+          "error": "#ffb4ab",
+          "error-container": "#93000a",
+          "on-error": "#690005",
+          "on-error-container": "#ffdad6",
+          "surface-tint": "#aecbd8"
+        },
+        spacing: {
+          "section-gap": "120px",
+          "margin-mobile": "20px",
+          "container-max": "1280px",
+          "unit": "8px",
+          "margin-desktop": "64px",
+          "gutter": "24px"
+        },
+        fontFamily: {
+          "body-md": ["Montserrat"],
+          "body-lg": ["Montserrat"],
+          "label-caps": ["Montserrat"],
+          "headline-sm": ["Playfair Display"],
+          "headline-md": ["Playfair Display"],
+          "display-lg": ["Playfair Display"],
+          "display-lg-mobile": ["Playfair Display"]
+        },
+        fontSize: {
+          "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+          "body-lg": ["18px", { lineHeight: "28px", fontWeight: "300" }],
+          "label-caps": ["12px", { lineHeight: "16px", letterSpacing: "0.15em", fontWeight: "600" }],
+          "headline-sm": ["24px", { lineHeight: "32px", fontWeight: "500" }],
+          "headline-md": ["32px", { lineHeight: "40px", fontWeight: "600" }],
+          "display-lg-mobile": ["40px", { lineHeight: "48px", fontWeight: "700" }],
+          "display-lg": ["64px", { lineHeight: "72px", letterSpacing: "-0.02em", fontWeight: "700" }]
+        }
+      }
+    }
+  }
+</script>
+<style>
+  /* ─── Base ─── */
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background-color:#0a1328;
+    color:#dae2ff;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+    font-family:'Montserrat',sans-serif;
+  }
+
+  /* ─── Material Symbols ─── */
+  .material-symbols-outlined{
+    font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 24;
+    display:inline-block;line-height:1;
+    text-transform:none;letter-spacing:normal;
+    word-wrap:normal;white-space:nowrap;direction:ltr;
+    vertical-align:middle;
+  }
+
+  /* ─── Scrollbar ─── */
+  ::-webkit-scrollbar{width:5px;}
+  ::-webkit-scrollbar-track{background:#050d22;}
+  ::-webkit-scrollbar-thumb{background:#e9c349;border-radius:10px;}
+
+  /* ─── Nav / Glass ─── */
+  .glass-nav{
+    background:rgba(10,19,40,.85);
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+  }
+
+  /* ─── Hero overlay ─── */
+  .hero-overlay{
+    background:linear-gradient(to bottom,rgba(5,13,34,.3),rgba(10,19,40,.95));
+  }
+
+  /* ─── Reveal animations ─── */
+  .reveal{
+    opacity:0;
+    transform:translateY(30px);
+    transition:all .9s cubic-bezier(.16,1,.3,1);
+  }
+  .reveal.active{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+  /* ─── Hover lift ─── */
+  .hover-lift{transition:transform .4s cubic-bezier(.165,.84,.44,1);}
+  .hover-lift:hover{transform:translateY(-8px);}
+
+  /* ─── Gallery caption overlay ─── */
+  .gallery-image-container{overflow:hidden;position:relative;cursor:pointer;}
+  .gallery-image-container img{transition:transform .8s cubic-bezier(.2,0,.2,1);}
+  .gallery-image-container:hover img{transform:scale(1.06);}
+  .caption-overlay{
+    background:linear-gradient(to top,rgba(10,19,40,.9) 0%,rgba(10,19,40,0) 100%);
+    opacity:0;transition:opacity .4s ease;
+  }
+  .gallery-image-container:hover .caption-overlay{opacity:1;}
+
+  /* ─── Asymmetric clip ─── */
+  .asymmetric-image{clip-path:polygon(0 0,100% 5%,100% 100%,0 95%);}
+
+  /* ─── Form inputs ─── */
+  .form-field input,
+  .form-field select,
+  .form-field textarea{
+    background:transparent!important;
+    border-top:none!important;
+    border-left:none!important;
+    border-right:none!important;
+    border-bottom:1px solid #42484a!important;
+    border-radius:0!important;
+    padding-left:0!important;
+    color:#dae2ff!important;
+    width:100%;
+    padding-top:.5rem;
+    padding-bottom:.5rem;
+    font-family:'Montserrat',sans-serif;
+    font-size:16px;
+  }
+  .form-field input:focus,
+  .form-field select:focus,
+  .form-field textarea:focus{
+    border-bottom-color:#e9c349!important;
+    box-shadow:none!important;
+    outline:none!important;
+  }
+  .form-field option{background:#131b30;color:#dae2ff;}
+
+  /* ─── Elegant underline ─── */
+  .elegant-underline{position:relative;}
+  .elegant-underline::after{
+    content:'';position:absolute;bottom:-4px;left:0;
+    width:100%;height:1px;background:#e9c349;
+    transform:scaleX(0);transform-origin:right;
+    transition:transform .4s cubic-bezier(.19,1,.22,1);
+  }
+  .elegant-underline:hover::after{transform:scaleX(1);transform-origin:left;}
+
+  /* ─── Glass panel ─── */
+  .glass-panel{
+    background:rgba(19,27,48,.5);
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+  }
+  .glass-card{
+    backdrop-filter:blur(20px);
+    background:rgba(19,27,48,.6);
+    border:1px solid rgba(174,203,216,.1);
+  }
+
+  /* ─── Float animation ─── */
+  @keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-10px)}100%{transform:translateY(0)}}
+  .float-animation{animation:float 4s ease-in-out infinite;}
+
+  /* ─── Fade in ─── */
+  @keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+  .fade-in{animation:fadeIn 1s ease-out forwards;}
+  .fade-in-delay{animation:fadeIn 1s ease-out .3s forwards;opacity:0;}
+  .fade-in-delay2{animation:fadeIn 1s ease-out .6s forwards;opacity:0;}
+
+  /* ─── Section separator ─── */
+  .section-sep{
+    height:1px;
+    background:linear-gradient(to right,transparent,rgba(233,195,73,.3),transparent);
+    margin:0;
+  }
+
+  /* ─── Nav Drawer ─── */
+  .nav-drawer{
+    transform:translateX(-100%);
+    transition:transform .45s cubic-bezier(.4,0,.2,1);
+  }
+  .nav-drawer.open{transform:translateX(0);}
+
+  /* ─── Active nav link ─── */
+  .nav-link{
+    position:relative;
+    transition:color .3s;
+  }
+  .nav-link::after{
+    content:'';position:absolute;bottom:-4px;left:0;
+    width:0;height:2px;background:#e9c349;
+    transition:width .3s;
+  }
+  .nav-link:hover::after,
+  .nav-link.active::after{width:100%;}
+
+  /* ─── Mobile bottom bar ─── */
+  .mobile-bottom-bar{
+    display:none;
+  }
+  @media(max-width:767px){
+    .mobile-bottom-bar{
+      display:flex;
+      position:fixed;
+      bottom:0;left:0;right:0;
+      background:rgba(5,13,34,.95);
+      backdrop-filter:blur(20px);
+      border-top:1px solid rgba(66,72,74,.4);
+      z-index:100;
+      padding:.5rem 0;
+    }
+    main,#home,section,.page-section{
+      padding-bottom:5rem!important;
+    }
+  }
+
+  /* ─── Menu item hover ─── */
+  .menu-item-hover .menu-price{transition:color .3s,transform .3s;}
+  .menu-item-hover:hover .menu-price{color:#e9c349;transform:translateX(4px);}
+
+  /* ─── Parallax ─── */
+  .parallax-bg{
+    background-attachment:fixed;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-size:cover;
+  }
+
+  /* ─── Ping animation ─── */
+  @keyframes ping{75%,100%{transform:scale(2);opacity:0}}
+  .ping-anim{animation:ping 1.2s cubic-bezier(0,0,.2,1) infinite;}
+
+  /* ─── Section active highlight for mobile nav ─── */
+  .mobile-nav-btn.active-page .material-symbols-outlined{color:#e9c349;}
+  .mobile-nav-btn.active-page span.nav-label{color:#e9c349;}
+
+  /* ─── Page crossfade transitions ─── */
+  .page-section{
+    display:none;
+    opacity:0;
+    transform:translateY(18px);
+    transition:opacity .55s cubic-bezier(.22,1,.36,1), transform .55s cubic-bezier(.22,1,.36,1);
+    will-change:opacity,transform;
+  }
+  .page-section.active{
+    display:block;
+  }
+  .page-section.visible{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+  /* ─── Scroll progress bar ─── */
+  #scroll-progress{
+    position:fixed;top:0;left:0;
+    height:2px;width:0%;
+    background:linear-gradient(to right,#e9c349,#af8d11);
+    z-index:9999;
+    transition:width .1s linear;
+    pointer-events:none;
+  }
+
+  /* ─── Smooth momentum scroll container ─── */
+  html{
+    scroll-behavior:smooth;
+    overflow-x:hidden;
+  }
+
+  /* ─── Enhanced reveal ─── */
+  .reveal{
+    opacity:0;
+    transform:translateY(28px);
+    transition:opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1);
+    will-change:opacity,transform;
+  }
+  .reveal.active{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+  /* ─── Drink card ─── */
+  .drink-card:hover{
+    border-color:rgba(233,195,73,.4)!important;
+    background:rgba(23,31,52,.8)!important;
+  }
+
+  /* ─── Accent line ─── */
+  .accent-line{
+    display:inline-block;
+    width:40px;height:2px;
+    background:#e9c349;
+    margin-right:12px;
+    vertical-align:middle;
+  }
+</style>
+</head>
+<body class="font-body-md selection:bg-secondary/20 selection:text-secondary">
+
+<!-- Scroll progress bar -->
+<div id="scroll-progress"></div>
+
+
+<!-- ═══════════════════════════════════════════════════════════════
+     TOP NAVIGATION BAR (Desktop & Mobile)
+═══════════════════════════════════════════════════════════════════ -->
+<header id="top-nav" class="fixed top-0 w-full z-50 bg-surface-dim/85 glass-nav border-b border-outline-variant/25 transition-all duration-500">
+  <div class="flex justify-between items-center px-5 md:px-16 py-4 max-w-[1600px] mx-auto">
+    <!-- Hamburger (mobile) -->
+    <button id="menu-toggle" class="text-primary hover:text-secondary transition-colors md:hidden" aria-label="Open Menu">
+      <span class="material-symbols-outlined text-[28px]">menu</span>
+    </button>
+
+    <!-- Logo -->
+    <div class="font-display-lg text-headline-sm md:text-headline-md tracking-widest text-secondary uppercase cursor-pointer" onclick="showSection('home')">
+      LATIONABAR
+    </div>
+
+    <!-- Desktop links -->
+    <nav class="hidden md:flex items-center gap-8 font-label-caps text-label-caps">
+      <button onclick="showSection('home')" class="nav-link text-on-surface-variant hover:text-secondary transition-colors" id="nav-home">HOME</button>
+      <button onclick="showSection('menu')" class="nav-link text-on-surface-variant hover:text-secondary transition-colors" id="nav-menu">MENU</button>
+      <button onclick="showSection('drinks')" class="nav-link text-on-surface-variant hover:text-secondary transition-colors" id="nav-drinks">DRINKS</button>
+      <button onclick="showSection('gallery')" class="nav-link text-on-surface-variant hover:text-secondary transition-colors" id="nav-gallery">GALLERY</button>
+      <button onclick="showSection('location')" class="nav-link text-on-surface-variant hover:text-secondary transition-colors" id="nav-location">LOCATION</button>
+    </nav>
+
+    <!-- Book Now CTA -->
+    <button onclick="showSection('reservations')" class="border border-secondary text-secondary font-label-caps text-label-caps px-6 py-2.5 hover:bg-secondary hover:text-on-secondary transition-all duration-300 active:scale-95">
+      BOOK
+    </button>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     NAVIGATION DRAWER (Slide-in)
+═══════════════════════════════════════════════════════════════════ -->
+<div id="drawer-overlay" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[55] opacity-0 pointer-events-none transition-opacity duration-300"></div>
+<aside id="nav-drawer" class="nav-drawer fixed inset-y-0 left-0 w-80 z-[60] bg-surface-container-lowest border-r border-outline-variant/20 shadow-2xl flex flex-col p-8 gap-6">
+  <div class="flex justify-between items-center pb-4 border-b border-outline-variant/10">
+    <span class="font-headline-md text-headline-md text-secondary">LATIONABAR</span>
+    <button id="close-drawer" class="text-on-surface-variant hover:text-secondary transition-colors">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+  </div>
+  <nav class="flex flex-col gap-2">
+    <button onclick="showSection('home');closeDrawer()" class="flex items-center gap-4 text-on-surface-variant font-label-caps text-label-caps pl-4 py-3 hover:bg-surface-variant/40 rounded-lg transition-all text-left" id="drawer-home">
+      <span class="material-symbols-outlined">home</span> HOME
+    </button>
+    <button onclick="showSection('menu');closeDrawer()" class="flex items-center gap-4 text-on-surface-variant font-label-caps text-label-caps pl-4 py-3 hover:bg-surface-variant/40 rounded-lg transition-all text-left" id="drawer-menu">
+      <span class="material-symbols-outlined">restaurant_menu</span> MENU
+    </button>
+    <button onclick="showSection('drinks');closeDrawer()" class="flex items-center gap-4 text-on-surface-variant font-label-caps text-label-caps pl-4 py-3 hover:bg-surface-variant/40 rounded-lg transition-all text-left" id="drawer-drinks">
+      <span class="material-symbols-outlined">local_bar</span> DRINKS
+    </button>
+    <button onclick="showSection('gallery');closeDrawer()" class="flex items-center gap-4 text-on-surface-variant font-label-caps text-label-caps pl-4 py-3 hover:bg-surface-variant/40 rounded-lg transition-all text-left" id="drawer-gallery">
+      <span class="material-symbols-outlined">photo_library</span> GALLERY
+    </button>
+    <button onclick="showSection('location');closeDrawer()" class="flex items-center gap-4 text-on-surface-variant font-label-caps text-label-caps pl-4 py-3 hover:bg-surface-variant/40 rounded-lg transition-all text-left" id="drawer-location">
+      <span class="material-symbols-outlined">location_on</span> LOCATION
+    </button>
+    <button onclick="showSection('reservations');closeDrawer()" class="flex items-center gap-4 text-secondary font-bold font-label-caps text-label-caps pl-4 py-3 hover:bg-surface-variant/40 rounded-lg transition-all text-left border-l-2 border-secondary" id="drawer-reservations">
+      <span class="material-symbols-outlined">event_available</span> RESERVATIONS
+    </button>
+  </nav>
+  <div class="mt-auto pt-8 border-t border-outline-variant/10">
+    <p class="font-label-caps text-label-caps text-on-surface-variant/50">WROCŁAW, POLAND</p>
+    <p class="font-body-md text-on-surface-variant/40 text-sm mt-1">OPEN DAILY: 16:00 — 02:00</p>
+  </div>
+</aside>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     PAGE SECTIONS WRAPPER
+═══════════════════════════════════════════════════════════════════ -->
+<main class="pt-[72px]">
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  HOME PAGE                               ║
+       ╚══════════════════════════════════════════╝ -->
+  <div id="page-home" class="page-section active">
+    <!-- Hero -->
+    <header class="relative h-screen flex items-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <div class="w-full h-full bg-cover bg-center transition-transform duration-[12s] scale-105 hover:scale-110" style="background-image:url('https://lh3.googleusercontent.com/aida/AP1WRLtK9gTl8pkqL3Bd8KlXzCSjkhC4RlqqxmOCGt1I52EwcCR1FG6IPYHCjRv5NMlUc5W-qSwJYNb-4e4IGv3U4ZqHH947hOCKqWRUn4DRUCgDiTIGgA-KGJLklb-mMLG6wjbroO8JG5ghfotXm6Y5xhARCpXjm35JEsuXVk9fyXL9htmlCbGNKNk4blFbQTxp0g_BfBtv2kmSne_jzsP2mKkqKAqRqzf9K1Nm-Mtt9gPDw6blKyE_slNreS8')"></div>
+        <div class="absolute inset-0 hero-overlay"></div>
+      </div>
+      <div class="relative z-10 px-5 md:px-16 max-w-[1280px] mx-auto w-full">
+        <div class="max-w-3xl">
+          <p class="font-label-caps text-label-caps text-secondary mb-4 tracking-[.3em] uppercase fade-in">Est. 2024 • Wrocław</p>
+          <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6 fade-in-delay">
+            Lationabar: Where Latin Soul<br class="hidden md:block"/> Meets Wrocław's Heart
+          </h1>
+          <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl fade-in-delay2">
+            An exquisite collection of wines, cocktails, and culinary delights in a moody, elegant setting. Experience the rhythm of hospitality.
+          </p>
+          <div class="flex flex-wrap gap-4 fade-in-delay2">
+            <button onclick="showSection('menu')" class="bg-secondary text-on-secondary-container font-label-caps text-label-caps px-10 py-4 hover:bg-secondary-fixed transition-colors duration-300 active:scale-95">
+              Explore Menu
+            </button>
+            <button onclick="showSection('gallery')" class="border border-white/30 text-white font-label-caps text-label-caps px-10 py-4 hover:border-white transition-colors duration-300">
+              Gallery
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce cursor-pointer" onclick="document.getElementById('home-about').scrollIntoView({behavior:'smooth'})">
+        <span class="material-symbols-outlined text-secondary text-4xl">keyboard_double_arrow_down</span>
+      </div>
+    </header>
+
+    <!-- About / Sanctuary section -->
+    <section id="home-about" class="py-[120px] px-5 md:px-16 max-w-[1280px] mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 reveal">
+          <div class="relative group overflow-hidden rounded-xl">
+            <img src="https://lh3.googleusercontent.com/aida/AP1WRLs0ySN8cxNRdXenqojPpjvnerIHPDEvDuIABdrSWV0Iapuq-qvFt9uiZNzPLlY1kn8E2zAT9yi1mp7LnqiVwNMA9jxLjzs_rxNRKCwu3O9IJqUcPDIgddI9XnyvGBHxQpfFF6X5VE2BqWLA-frZsoW28xzxQPKDlJndP3H6wS2c3WfkgQHd7E5yyQ9IQBKOewjGqdoCdADDutkWG6FScPL0XJrDMpRVK5DWBeew2rMDYnRsASAs7nRyGZA"
+              alt="Interior of Lationabar" class="w-full h-[480px] md:h-[580px] object-cover asymmetric-image shadow-2xl transition-transform duration-700 group-hover:scale-105"/>
+            <div class="absolute -bottom-6 -right-6 w-48 h-48 border-t-2 border-l-2 border-secondary/20 hidden lg:block"></div>
+          </div>
+        </div>
+        <div class="lg:col-span-5 lg:pl-10 reveal">
+          <p class="font-label-caps text-label-caps text-secondary mb-4">Atmosphere</p>
+          <h2 class="font-display-lg text-headline-md lg:text-headline-md mb-8 leading-tight" style="font-size:clamp(28px,3vw,40px)">
+            A Sanctuary of <br/><span class="italic font-normal">Sabor &amp; Style</span>
+          </h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+            Designed for the discerning soul, Lationabar blends raw industrial textures with lush, Latin-inspired accents. Every corner tells a story of craftsmanship and curated comfort, where low light meets high spirits.
+          </p>
+          <button onclick="showSection('gallery')" class="group flex items-center gap-4 text-secondary font-label-caps text-label-caps">
+            DISCOVER THE SPACE
+            <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-sep"></div>
+
+    <!-- Signature Offerings -->
+    <section class="bg-surface-container-lowest py-[120px]">
+      <div class="px-5 md:px-16 max-w-[1280px] mx-auto">
+        <div class="text-center mb-20 reveal">
+          <p class="font-label-caps text-label-caps text-secondary mb-4 uppercase">The Collection</p>
+          <h2 class="font-display-lg text-display-lg-mobile md:text-headline-md italic" style="font-size:clamp(32px,4vw,56px)">Signature Offerings</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <!-- Liquid Poetry -->
+          <div class="reveal">
+            <div class="relative overflow-hidden mb-6 h-[400px] rounded-xl">
+              <img src="https://lh3.googleusercontent.com/aida/AP1WRLuN_ICQbVOZ_EKgFn0yA213aIo-fS2SxhoG-g4lghj9pM_fRVCJGYJahK9gJiG9LZjAJmemtLFgDmW6FDxP7jUbv5w-Qj_-B5QfP_ETIGDI_NMQUiRQxPaxvZxoJMvsvy3l_lWS1YNvi57OsnBOXlcU63UPwVx-z3V_r8SdNfnJSzgvjqBIXgKhNr9Lw7jK5WdbsLco-RBIIvgxh2mWzHfUEiyQ5M6oJVHTlF2ETuWVJj93g8WCd4hPQw"
+                alt="Wine cellar selection" class="w-full h-full object-cover hover-lift"/>
+            </div>
+            <div class="flex justify-between items-end mb-3">
+              <h3 class="font-headline-md text-headline-sm">Liquid Poetry</h3>
+              <span class="font-headline-sm italic text-secondary">Wine &amp; Spirits</span>
+            </div>
+            <p class="font-body-md text-on-surface-variant leading-relaxed">A masterfully curated cellar featuring rare vintages from Latin America and Europe's finest estates. From bold Malbecs to artisanal Mezcal cocktails, our liquid map is boundless.</p>
+          </div>
+          <!-- Culinary Delights -->
+          <div class="reveal" style="transition-delay:150ms">
+            <div class="relative overflow-hidden mb-6 h-[400px] rounded-xl">
+              <img src="https://lh3.googleusercontent.com/aida/AP1WRLunpKI-khdoJuv6PAbk2uuljiDzJitODra5kQ3EJ7wNJzp3a37S7zm9RJjfwYqjjjWzVegphtaSdo2aC6R1LAPARJqfUhHgLrpLCEh_GGPjxhslGzKFWbzdbXn4U8RYTrfD72kCukH9q1_GfyAsgAQYEqYFNYQTuudf2GYw5IHIyhbItnq1ctyfHyW4MI34_Y45nfujQlZ_t0DULNNS7uRUn6PIIUl5Z_TBYfjjr_GHs0EJkPVMC02PCMA"
+                alt="Chef prepared dish" class="w-full h-full object-cover hover-lift"/>
+            </div>
+            <div class="flex justify-between items-end mb-3">
+              <h3 class="font-headline-md text-headline-sm">Culinary Delights</h3>
+              <span class="font-headline-sm italic text-secondary">Tapas &amp; Mains</span>
+            </div>
+            <p class="font-body-md text-on-surface-variant leading-relaxed">Elevated flavors that bridge continents. Small plates designed for sharing, featuring local Wrocław ingredients treated with traditional Latin techniques and spices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-sep"></div>
+
+    <!-- Gallery Teaser Banner -->
+    <section class="relative h-[70vh] flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <div class="w-full h-full bg-cover bg-center opacity-40" style="background-image:url('https://lh3.googleusercontent.com/aida/AP1WRLu5qazjssrpRzkLspis2-MhroYwfna4YZkpqqzfK0W78pHuC6TSvc1JeUfzPv0uSUxZjIcEporGO6ntAik3Pl8xgZrXxUvCZrJj2jw9aYmvtHRGcUKiF3blOd1_6D__TaFW1b_VIwhnBLeA8Ns2ofIIVsB4uDZmb1WT2uTY4tVIAVtMThrdpyuWjCjh5hjU-VzsQggy5DDE_XiZitX41Qnywv3Or0tgv3UFgbY1mVzLVDFsAnIO_VqazFs')"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background"></div>
+      </div>
+      <div class="relative z-10 text-center px-5 reveal">
+        <p class="font-label-caps text-label-caps text-secondary mb-6 tracking-widest">VISUAL VOYAGE</p>
+        <h2 class="font-display-lg text-display-lg-mobile md:text-headline-md mb-10" style="font-size:clamp(36px,5vw,64px)">Immersive Moments</h2>
+        <button onclick="showSection('gallery')" class="group inline-flex items-center gap-6 border-b border-secondary pb-4 text-white font-headline-sm hover:text-secondary transition-colors">
+          View Full Gallery
+          <span class="material-symbols-outlined text-3xl group-hover:translate-x-4 transition-transform">trending_flat</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Stats bar -->
+    <section class="bg-surface-container py-16">
+      <div class="max-w-[1280px] mx-auto px-5 md:px-16 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="reveal">
+          <div class="font-display-lg text-secondary italic text-4xl md:text-5xl mb-2">300+</div>
+          <p class="font-label-caps text-label-caps text-on-surface-variant">Wine Labels</p>
+        </div>
+        <div class="reveal" style="transition-delay:100ms">
+          <div class="font-display-lg text-secondary italic text-4xl md:text-5xl mb-2">2024</div>
+          <p class="font-label-caps text-label-caps text-on-surface-variant">Established</p>
+        </div>
+        <div class="reveal" style="transition-delay:200ms">
+          <div class="font-display-lg text-secondary italic text-4xl md:text-5xl mb-2">5★</div>
+          <p class="font-label-caps text-label-caps text-on-surface-variant">Guest Rating</p>
+        </div>
+        <div class="reveal" style="transition-delay:300ms">
+          <div class="font-display-lg text-secondary italic text-4xl md:text-5xl mb-2">2</div>
+          <p class="font-label-caps text-label-caps text-on-surface-variant">Michelin Selection</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote section -->
+    <section class="py-24 px-5 md:px-16 text-center max-w-4xl mx-auto">
+      <span class="material-symbols-outlined text-secondary text-5xl mb-6 float-animation">format_quote</span>
+      <blockquote class="font-headline-md italic text-soft-ivory text-xl md:text-3xl mb-8 leading-relaxed reveal">
+        "Wine is the only artwork you can drink, and here, every pour tells a story of the soil and the sun."
+      </blockquote>
+      <p class="font-label-caps text-label-caps tracking-[.3em] text-secondary reveal">MARCIN — HEAD SOMMELIER</p>
+    </section>
+
+    <!-- Home Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant/10 py-16 px-5 md:px-16">
+      <div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+        <div class="max-w-xs">
+          <div class="font-display-lg text-headline-md text-secondary italic mb-4">Lationabar</div>
+          <p class="font-body-md text-on-surface-variant mb-6">Pomorska 1, Wrocław.<br/>Authentic rhythm, curated luxury.</p>
+          <div class="flex gap-4">
+            <a href="#" class="elegant-underline text-on-surface-variant hover:text-secondary transition-colors font-label-caps text-label-caps">Instagram</a>
+            <span class="text-outline">/</span>
+            <a href="#" class="elegant-underline text-on-surface-variant hover:text-secondary transition-colors font-label-caps text-label-caps">Facebook</a>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-16">
+          <div>
+            <h4 class="font-label-caps text-label-caps text-secondary mb-5">EXPLORE</h4>
+            <ul class="space-y-3 font-body-md text-on-surface-variant">
+              <li><button onclick="showSection('menu')" class="hover:text-secondary transition-colors">Menu</button></li>
+              <li><button onclick="showSection('gallery')" class="hover:text-secondary transition-colors">Gallery</button></li>
+              <li><button onclick="showSection('drinks')" class="hover:text-secondary transition-colors">Drinks</button></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-label-caps text-label-caps text-secondary mb-5">VISIT</h4>
+            <ul class="space-y-3 font-body-md text-on-surface-variant">
+              <li><button onclick="showSection('reservations')" class="hover:text-secondary transition-colors">Reservations</button></li>
+              <li><button onclick="showSection('location')" class="hover:text-secondary transition-colors">Location</button></li>
+              <li><a href="#" class="hover:text-secondary transition-colors">Careers</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="max-w-[1280px] mx-auto mt-12 pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="font-body-md text-on-surface-variant/50">© 2024 Lationabar Wrocław. All rights reserved.</p>
+        <p class="font-body-md text-on-surface-variant/50">Curated by Latin Soul Collective</p>
+      </div>
+    </footer>
+  </div><!-- /page-home -->
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  MENU PAGE                               ║
+       ╚══════════════════════════════════════════╝ -->
+  <div id="page-menu" class="page-section">
+    <!-- Hero -->
+    <header class="relative h-[55vh] md:h-[65vh] flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="https://lh3.googleusercontent.com/aida/AP1WRLunpKI-khdoJuv6PAbk2uuljiDzJitODra5kQ3EJ7wNJzp3a37S7zm9RJjfwYqjjjWzVegphtaSdo2aC6R1LAPARJqfUhHgLrpLCEh_GGPjxhslGzKFWbzdbXn4U8RYTrfD72kCukH9q1_GfyAsgAQYEqYFNYQTuudf2GYw5IHIyhbItnq1ctyfHyW4MI34_Y45nfujQlZ_t0DULNNS7uRUn6PIIUl5Z_TBYfjjr_GHs0EJkPVMC02PCMA"
+          alt="" class="w-full h-full object-cover opacity-35 scale-105"/>
+        <div class="absolute inset-0 bg-gradient-to-b from-background/70 via-transparent to-background"></div>
+      </div>
+      <div class="relative z-10 text-center px-5 fade-in">
+        <span class="font-label-caps text-label-caps text-secondary tracking-[.3em] mb-4 block">EXPERIENCE</span>
+        <h1 class="font-display-lg text-display-lg-mobile md:text-headline-md text-soft-ivory" style="font-size:clamp(40px,5vw,64px)">Culinary Art</h1>
+        <div class="w-12 h-px bg-secondary mx-auto mt-6 opacity-60"></div>
+      </div>
+    </header>
+
+    <main class="max-w-[1280px] mx-auto px-5 md:px-16 py-[80px]">
+      <!-- Tapas -->
+      <section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center mb-[100px]">
+        <div class="md:col-span-5 order-2 md:order-1">
+          <h2 class="font-headline-md text-headline-sm md:text-headline-md text-secondary mb-10">Tapas &amp; Starters</h2>
+          <div class="space-y-8">
+            <div class="menu-item-hover group border-b border-outline-variant/10 pb-6">
+              <div class="flex justify-between items-baseline mb-1">
+                <h3 class="font-headline-sm text-headline-sm text-soft-ivory group-hover:text-secondary transition-colors">Jamón Ibérico de Bellota</h3>
+                <span class="menu-price font-label-caps text-label-caps text-on-surface-variant">28</span>
+              </div>
+              <p class="font-body-md text-on-surface-variant italic">36-month cured acorn-fed ham, cristal bread, tomato rub.</p>
+            </div>
+            <div class="menu-item-hover group border-b border-outline-variant/10 pb-6">
+              <div class="flex justify-between items-baseline mb-1">
+                <h3 class="font-headline-sm text-headline-sm text-soft-ivory group-hover:text-secondary transition-colors">Patatas Bravas 'Lationa'</h3>
+                <span class="menu-price font-label-caps text-label-caps text-on-surface-variant">14</span>
+              </div>
+              <p class="font-body-md text-on-surface-variant italic">Triple-cooked potatoes, spicy smoked paprika oil, citrus aioli.</p>
+            </div>
+            <div class="menu-item-hover group">
+              <div class="flex justify-between items-baseline mb-1">
+                <h3 class="font-headline-sm text-headline-sm text-soft-ivory group-hover:text-secondary transition-colors">Gambas al Ajillo</h3>
+                <span class="menu-price font-label-caps text-label-caps text-on-surface-variant">22</span>
+              </div>
+              <p class="font-body-md text-on-surface-variant italic">Wild-caught prawns, confit garlic, chili, sherry reduction.</p>
+            </div>
+          </div>
+        </div>
+        <div class="md:col-span-6 md:col-start-7 order-1 md:order-2 mb-8 md:mb-0">
+          <div class="relative group overflow-hidden rounded-xl">
+            <img src="https://lh3.googleusercontent.com/aida/AP1WRLsv42vS83BMfdGtq7wjZRDm3-sz92DNGgcHJMvZEVkgsuy_z6QzEzvRt_hiynVGQqgYpdbm_1sYeKaWmQD5GPfsM9ZPGlqdz8F_JhLDS-N39zan63WdRsucFdtK1nkckNHx2Jb-1CXkYHMokIeZQorRUJz3aebOu6UHexKMQ_PoTCsOEk3_gIKhTMjHLy7rEln31p2jU9PFCv4hzO6UDao2RUsdbvS8rEMuZffKl7n2CMcKDdBOYLi9KQ"
+              alt="" class="w-full h-[400px] object-cover transition-transform duration-700 group-hover:scale-105"/>
+            <div class="absolute inset-0 border border-secondary/20 m-4 pointer-events-none rounded-lg"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Courses -->
+      <section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center mb-[100px]">
+        <div class="md:col-span-6 mb-8 md:mb-0">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="pt-10">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqvRxPzRRJgW_jtDPlyBvbXRCEwXhfTvmI_MV8SolZCUOJRCcHZd4h1VIT1rG0uDW5Bj7ST4aIwERTNM-RMBD34h7vBUB7BCXJUrA3aYWUCzkUJR7O4lT2NozawBRwdSE2Q69JQCepADU2uayigk0PT6BWn3yHG8v1cEZIwLB7cvHyhcJ1OeDzo_vlIrv4Gma2atP5aLcNRzjnXcwz6MPq0I0Zbl6gswV5Lz8AZtouO7uqTvbTHNiMDcT9muuFAzcqYSViu8EIrNc"
+                class="w-full h-72 object-cover rounded-xl shadow-xl" alt="Steak"/>
+            </div>
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSLYbUW3j_3FP5Ju4Fxm5gIrsX9DPLzUVMqvDoi2HVyUyghl7-hhB_XL0x9u1pRG0nY7q9KYbRs0XeM_GCEubp7x8CyUkOJWPoTC6DnfMes17nFkNfAEQbLbxdHnKbZqMKTvg_rdDYclDKPXTgLLDnA1giIMIsPinBTxEa-eMXw8wIBjOfVBEYbe7SSmJfNu6WFPqPtu0v3DVZL0bFJYcHDIOTpv7T4RLBAEsllPamC_4ZPZb-cufB7OwzTqTf3W3oEajsvGVf4Yk"
+                class="w-full h-72 object-cover rounded-xl shadow-xl" alt="Fish"/>
+            </div>
+          </div>
+        </div>
+        <div class="md:col-span-5 md:col-start-8">
+          <h2 class="font-headline-md text-headline-sm md:text-headline-md text-secondary mb-10 md:text-right">Main Courses</h2>
+          <div class="space-y-8">
+            <div class="menu-item-hover group border-b border-outline-variant/10 pb-6 md:text-right">
+              <div class="flex md:flex-row-reverse justify-between items-baseline mb-1">
+                <h3 class="font-headline-sm text-headline-sm text-soft-ivory group-hover:text-secondary transition-colors">Argentine Prime Ribeye</h3>
+                <span class="menu-price font-label-caps text-label-caps text-on-surface-variant">42</span>
+              </div>
+              <p class="font-body-md text-on-surface-variant italic">Grass-fed beef, chimichurri rojo, smoked sea salt, roasted marrow.</p>
+            </div>
+            <div class="menu-item-hover group border-b border-outline-variant/10 pb-6 md:text-right">
+              <div class="flex md:flex-row-reverse justify-between items-baseline mb-1">
+                <h3 class="font-headline-sm text-headline-sm text-soft-ivory group-hover:text-secondary transition-colors">Lobster &amp; Saffron Paella</h3>
+                <span class="menu-price font-label-caps text-label-caps text-on-surface-variant">38</span>
+              </div>
+              <p class="font-body-md text-on-surface-variant italic">Bomba rice, socarrat, blue lobster, saffron filaments, roasted pimientos.</p>
+            </div>
+            <div class="menu-item-hover group md:text-right">
+              <div class="flex md:flex-row-reverse justify-between items-baseline mb-1">
+                <h3 class="font-headline-sm text-headline-sm text-soft-ivory group-hover:text-secondary transition-colors">Iberian Pork Pluma</h3>
+                <span class="menu-price font-label-caps text-label-caps text-on-surface-variant">34</span>
+              </div>
+              <p class="font-body-md text-on-surface-variant italic">Acorn-fed pork, truffle mash, honey-glazed baby carrots.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Desserts -->
+      <section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-5 order-2 md:order-1">
+          <h2 class="font-headline-md text-headline-sm md:text-headline-md text-secondary mb-10">Desserts</h2>
+          <div class="space-y-8">
+            <div class="menu-item-hover group border-b border-outline-variant/10 pb-6">
+              <div class="flex justify-between items-baseline mb-1">
+                <h3 class="font-headline-sm text-headline-sm text-soft-ivory group-hover:text-secondary transition-colors">Chocolate Lava Cake</h3>
+                <span class="menu-price font-label-caps text-label-caps text-on-surface-variant">12</span>
+              </div>
+              <p class="font-body-md text-on-surface-variant italic">Valrhona 70% chocolate, raspberry coulis, vanilla bean gelato.</p>
+            </div>
+            <div class="menu-item-hover group">
+              <div class="flex justify-between items-baseline mb-1">
+                <h3 class="font-headline-sm text-headline-sm text-soft-ivory group-hover:text-secondary transition-colors">Crema Catalana</h3>
+                <span class="menu-price font-label-caps text-label-caps text-on-surface-variant">10</span>
+              </div>
+              <p class="font-body-md text-on-surface-variant italic">Traditional custard, caramelized sugar crust, hints of cinnamon &amp; lemon.</p>
+            </div>
+          </div>
+          <div class="mt-16 border-t border-outline-variant/20 pt-6">
+            <p class="font-label-caps text-label-caps text-on-surface-variant/50 leading-relaxed uppercase">
+              All prices in Euros. Please inform our staff of any allergies.<br/>
+              A 10% service charge will be added to your bill.
+            </p>
+          </div>
+        </div>
+        <div class="md:col-span-6 md:col-start-7 order-1 md:order-2 mb-8 md:mb-0">
+          <div class="relative h-[460px]">
+            <img src="https://lh3.googleusercontent.com/aida/AP1WRLsigAxQIxisokO6LCOBVHH23wqmFMc5C3nUgBj4Fvqf8uHHf83WP8DwhzBL5csGN5ukwoJPe6DQ6zjUpfHVw1ekzvvaN3n3PnN1j0TTBGJItH43LvPYk_-vW3KT3o5f0HFFP6KZ8EHnXVSBa-lXSDdMC73ui-eniO47MzZ_uRhsI8sX6NeamYn7HOcwSxRm8j-9OStfi3KMPMe8Oz83aAXxnj7XLRdXWqlB0UnUTlwKFFZhOmL-2imfUoQ"
+              alt="" class="asymmetric-image w-full h-full object-cover rounded-xl"/>
+            <div class="absolute -bottom-6 -left-6 bg-surface-container-high p-6 hidden md:block rounded-lg">
+              <p class="font-headline-sm italic text-secondary text-lg">"The finale should be as memorable as the introduction."</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Menu Footer -->
+    <footer class="w-full bg-surface-container-low border-t border-outline-variant/10 flex flex-col items-center text-center gap-6 py-12 px-5 mt-16">
+      <div class="font-headline-sm text-headline-sm text-secondary">LATIONABAR</div>
+      <div class="flex flex-wrap justify-center gap-8">
+        <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all uppercase">Instagram</a>
+        <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all uppercase">Facebook</a>
+        <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all uppercase">Privacy Policy</a>
+      </div>
+      <div class="font-body-md text-on-surface opacity-50">© 2024 LATIONABAR WROCŁAW. ALL RIGHTS RESERVED.</div>
+    </footer>
+  </div><!-- /page-menu -->
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  DRINKS PAGE                             ║
+       ╚══════════════════════════════════════════╝ -->
+  <div id="page-drinks" class="page-section">
+    <!-- Hero -->
+    <section class="px-5 md:px-16 pt-8 pb-16">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="relative overflow-hidden rounded-xl group mb-12" style="aspect-ratio:21/9;min-height:240px">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDcyq1LryJ4wTrx6-wjVEcxq567yVZtrzBLQeAT06ltgo-2r_O_rvIvKKu2kNKNAXwSy7jqEpF9GUYdX5EdfDqNSzCorqqFiTbE4Ev_-_6Su94S0iqUTtXSy3mkHI9Op5xZ5QR_ub3AdU8Td48SB5JI7IY0IQkO6yqFVKuOfIRM8pKWzpXDRUk4kAIGp0FVi8PDKrGSrlPMS7WTf7Z4Pzec_5OTv2t0EPdRhkmP-Z3UJ-FmrXOJHpeFrEQ8bexx1yKNrPcRqLXYSw"
+            class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" alt="Wine cellar"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent flex items-end p-8 md:p-14">
+            <div class="max-w-2xl">
+              <span class="font-label-caps text-label-caps text-secondary block mb-3 uppercase">The Curation</span>
+              <h1 class="font-display-lg text-display-lg-mobile md:text-headline-md text-on-surface" style="font-size:clamp(36px,5vw,60px)">The Cellar &amp; The Bar</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Journey -->
+    <section class="px-5 md:px-16 mb-[100px]">
+      <div class="max-w-[1280px] mx-auto grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="font-headline-md text-headline-sm md:text-headline-md text-on-surface mb-5">A Curated Journey</h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 leading-relaxed">Our collection is a dialogue between continents. From the robust, sun-drenched vineyards of South America to the elegant, limestone-born terroirs of Europe, each selection is made with intention.</p>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="glass-card p-5 rounded-xl border-l-2 border-secondary">
+              <span class="font-label-caps text-label-caps text-secondary block mb-2 uppercase">Fine Wines</span>
+              <p class="font-body-md text-on-surface-variant">Rare vintages and artisanal houses.</p>
+            </div>
+            <div class="glass-card p-5 rounded-xl border-l-2 border-tertiary">
+              <span class="font-label-caps text-label-caps text-tertiary block mb-2 uppercase">Spirits</span>
+              <p class="font-body-md text-on-surface-variant">Small-batch distillations from the south.</p>
+            </div>
+          </div>
+        </div>
+        <div class="relative rounded-xl overflow-hidden shadow-2xl transform rotate-1 hover:rotate-0 transition-transform duration-700">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn_WwMRVI3nKYa8UrQD6QZxow_NUecAJuVd0hGkD214neDBvHc41YOGaqqBUjbZdExmHvDIOicaMI4rnEQOtmQlsPUZTJ1TYYAvqqs1miIRkGX2eegAC3geiYWIDaRHEFcVqS8SacPyOyr0nol_QcLIzSiyLzJK1Exx0fOpS5ldn_H2htvfevT25_k_GgIsOMtlAhyujVIiaXnofvUL9MsUBTgmVXqhLCq_d5pvxQngBjXI0DAFAcQo2EgqFAzF874gydohPIJegw"
+            class="w-full object-cover" style="aspect-ratio:4/3" alt="Wine selection"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seasonal Highlights Grid -->
+    <section class="px-5 md:px-16 mb-[100px]">
+      <div class="max-w-[1280px] mx-auto">
+        <h3 class="font-label-caps text-label-caps text-secondary mb-10 text-center uppercase">Seasonal Highlights</h3>
+        <div class="grid md:grid-cols-12 gap-6 items-stretch">
+          <div class="md:col-span-7">
+            <div class="group relative overflow-hidden rounded-xl min-h-[380px]">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuApbVhhE_ioyzCBU5txNq1zUzGy-dyjM5nU3rN_XvEFA540ysVlQWEcTxYls8bPKPawR84LZNSkEwtGKBoVkrC1gBrNXABSfI7oIcrqMKa6L_PPFq7Q11GzcgYY-GK34wr88ONDXdAVHzWHVzwsJ8Js5faAUY0u9gvcAzTpAkHAC92uJKXMOF5ska13hzUUypnwuVUxPQh7JGhnWKoRMcUNZXJ5UiMdqdWbuot8M1GuKcCJM20_FMMK3FoFi4n4AK6rNw3PXzXwr_0"
+                class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" alt="Red wine"/>
+              <div class="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent p-10 flex flex-col justify-end">
+                <h4 class="font-headline-md text-headline-sm text-on-surface mb-2">The Reds</h4>
+                <p class="font-body-md text-on-surface-variant max-w-md italic">Tannic masterpieces from the heart of Mendoza and Burgundy.</p>
+              </div>
+            </div>
+          </div>
+          <div class="md:col-span-5">
+            <div class="group relative overflow-hidden rounded-xl min-h-[380px]">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjvyqP2UGci-yc-3RUcCopF5V0Onc1Zp73ovdkNVkcQYe2cQlh6oKDT4MqTWKaDxVpvFIXpKXTanzRKZx3zpB0I-I0e2MJi-dv2qz7MkQ_DGRTq5Joj9nSai15OKhfWu0XOGGNcIMRqxQSZQqoIjAJpxPWtOTnsye-HueKH0kl1jwXLpAFsmmWOgPBczWMI70QRdWPLCb9pDMBbC3Rp15Qrc-IhhKo8-0yDDIbvtNcQq2aCQ3ssbF-Yee-EHGhb7xOkjUj8RlSdZQ"
+                class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" alt="Champagne"/>
+              <div class="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent p-10 flex flex-col justify-end">
+                <h4 class="font-headline-md text-headline-sm text-on-surface mb-2">The Sparkle</h4>
+                <p class="font-body-md text-on-surface-variant italic">Precise effervescence for the most storied celebrations.</p>
+              </div>
+            </div>
+          </div>
+          <div class="md:col-span-12">
+            <div class="group relative overflow-hidden rounded-xl min-h-[280px]">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRdyk7QzpgXiwBEKHN-um_2Nn0Hlb7xeshDyZetZrLAoM-Qy491aX6RnV4PphUqNzJFYJ29vFgkrM2aQET5gY0paB3o1aVmFIzqN9FpEPqDho7NfwXpQnpz6MsWTAjk-JV1Ez9Ts4o4PztZnnOVY-AtJGzQYSw4edechkB44sssqp6_cr1mGV83zD1G2Dz4XXy58UTg3hZcq_ggbm-suJ5Ev7NfPFgeQY5UyvgPk75BM7E93jVnXTaf_rlJu1J04mQf-smv_i8YYQ"
+                class="w-full h-full max-h-[360px] object-cover transition-transform duration-1000 group-hover:scale-105" alt="Rosé"/>
+              <div class="absolute inset-0 bg-gradient-to-r from-background/80 via-background/30 to-transparent p-10 flex flex-col justify-center">
+                <h4 class="font-headline-md text-headline-sm text-on-surface mb-2">Summer Rosé</h4>
+                <p class="font-body-md text-on-surface-variant max-w-sm italic">Delicate notes of wild strawberry and coastal minerality.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cocktail List -->
+    <section class="px-5 md:px-16 mb-[100px]">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-14">
+          <h2 class="font-headline-md text-headline-sm md:text-headline-md text-on-surface mb-4">Cocktail Latin-Spirits</h2>
+          <div class="h-px w-20 bg-secondary mx-auto"></div>
+        </div>
+        <div class="space-y-2">
+          <!-- Item -->
+          <div class="group flex flex-col md:flex-row justify-between items-start md:items-center py-6 border-b border-outline-variant/10 hover:bg-surface-variant/5 transition-colors px-4 rounded-lg">
+            <div class="mb-3 md:mb-0">
+              <h5 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">OAXACA NEGRONI</h5>
+              <p class="font-body-md text-on-surface-variant italic">Mezcal Joven, Campari, Sweet Vermouth, Charred Orange.</p>
+            </div>
+            <span class="font-headline-sm text-headline-sm italic text-secondary shrink-0 ml-4">55 €</span>
+          </div>
+          <div class="group flex flex-col md:flex-row justify-between items-start md:items-center py-6 border-b border-outline-variant/10 hover:bg-surface-variant/5 transition-colors px-4 rounded-lg">
+            <div class="mb-3 md:mb-0">
+              <h5 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">PISCO SPRITZ</h5>
+              <p class="font-body-md text-on-surface-variant italic">Pisco Acholado, St. Germain, Prosecco, Mint, Cucumber.</p>
+            </div>
+            <span class="font-headline-sm text-headline-sm italic text-secondary shrink-0 ml-4">48 €</span>
+          </div>
+          <div class="group flex flex-col md:flex-row justify-between items-start md:items-center py-6 border-b border-outline-variant/10 hover:bg-surface-variant/5 transition-colors px-4 rounded-lg">
+            <div class="mb-3 md:mb-0">
+              <h5 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">LATINO OLD FASHIONED</h5>
+              <p class="font-body-md text-on-surface-variant italic">Aged Rum, Chocolate Bitters, Agave, Smoked Cinnamon.</p>
+            </div>
+            <span class="font-headline-sm text-headline-sm italic text-secondary shrink-0 ml-4">62 €</span>
+          </div>
+          <div class="group flex flex-col md:flex-row justify-between items-start md:items-center py-6 hover:bg-surface-variant/5 transition-colors px-4 rounded-lg">
+            <div class="mb-3 md:mb-0">
+              <h5 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">CLOUDY BAY PINOT NOIR</h5>
+              <p class="font-body-md text-on-surface-variant italic">Marlborough 2012. Notes of dark cherry and wild thyme.</p>
+            </div>
+            <span class="font-headline-sm text-headline-sm italic text-secondary shrink-0 ml-4">320 €</span>
+          </div>
+        </div>
+        <div class="mt-14 text-center">
+          <button class="font-label-caps text-label-caps border border-secondary text-secondary px-10 py-4 hover:bg-secondary hover:text-surface transition-all duration-500 tracking-widest uppercase">
+            View Full Wine List
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Drinks Footer -->
+    <footer class="w-full bg-surface-container-low border-t border-outline-variant/10 flex flex-col items-center text-center gap-6 py-12 px-5">
+      <div class="font-headline-sm text-headline-sm text-secondary">LATIONABAR</div>
+      <div class="flex flex-wrap justify-center gap-8">
+        <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all uppercase">Instagram</a>
+        <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all uppercase">Facebook</a>
+        <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all uppercase">Contact</a>
+      </div>
+      <div class="font-body-md text-on-surface opacity-50">© 2024 LATIONABAR WROCŁAW. ALL RIGHTS RESERVED.</div>
+    </footer>
+  </div><!-- /page-drinks -->
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  GALLERY PAGE                            ║
+       ╚══════════════════════════════════════════╝ -->
+  <div id="page-gallery" class="page-section">
+    <main class="pt-8 pb-24 px-5 md:px-16 max-w-[1280px] mx-auto">
+      <div class="mb-14 text-center md:text-left">
+        <h1 class="font-display-lg text-display-lg-mobile md:text-headline-md text-soft-ivory mb-4" style="font-size:clamp(36px,5vw,60px)">The Atmosphere</h1>
+        <div class="w-20 h-1 bg-secondary mx-auto md:mx-0 mb-6"></div>
+        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">A curated visual journey through our intimate interiors, sun-drenched terrace, and the meticulous details that define the Lationabar experience.</p>
+      </div>
+
+      <!-- Bento Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-5">
+        <div class="md:col-span-8 gallery-image-container group rounded-xl overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/AP1WRLt64-xKmKMqfsojWxS7D8yDGVz5CqxIW3DB-AC1mo0X46-Z85BaL45c5AqaJsaZ9JDJJ34CykvhdrUUuukHRjVWcHYu1uVTZFSQdEdqozQCVDsQNm2ARKfUZ0aiPj9x_S-R9o0HcGwNZP13eyD0B9_73lvwvCbvP9JCkP1S3fGNbn0hZ1nOKBHfk8b6oHv4X4s6vtLhWceqP8LteblxaIIubCWK3E5mqJfQCVl4_MsNKPCjnaZVCiR2gA"
+            alt="Interior" class="w-full h-[360px] md:h-[540px] object-cover"/>
+          <div class="caption-overlay absolute inset-0 flex items-end p-8">
+            <div><p class="font-label-caps text-label-caps text-secondary mb-2">INTERIORS</p><h3 class="font-headline-sm text-headline-sm text-soft-ivory">Golden Hour Reflections</h3></div>
+          </div>
+        </div>
+        <div class="md:col-span-4 gallery-image-container group rounded-xl overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/AP1WRLt-dvh3FtBGgN2m58MrfeAFB31QvrcE_W1vYlUyaEJ9XIZ0tVNvbrsgw8sNcD_AMBdl8whQzoJMzMxsgNEIAc6UoIhV-bb8IieQX_8EMECd0QdgF1SnGZonQXFyQxxnL_fljeLZMo5JunfiWuvu-PMoL4oTPmZi62zzTEW-Bbx2wQNOb6qVC0UGCOan4USz49GjCT1uRMU8WtKKgcdcwB8R6bpmm8ZFCYFkbtSohU1pLVhyEHghayFeCLk"
+            alt="Michelin" class="w-full h-[360px] md:h-[540px] object-cover"/>
+          <div class="caption-overlay absolute inset-0 flex items-end p-8">
+            <div><p class="font-label-caps text-label-caps text-secondary mb-2">ACCOLADES</p><h3 class="font-headline-sm text-headline-sm text-soft-ivory">Michelin Selection 2026</h3></div>
+          </div>
+        </div>
+        <div class="md:col-span-4 gallery-image-container group rounded-xl overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/AP1WRLtHhKmVugiZ6deU9Axv3maMAIf7AGLMmImzMP9pGzOBnPQuW1M6ZszMwv9X3aMoUgvJ7uxJXBCdPKdhj7WGh74cSpR6CCrlQU5Y2kMLpdENUDRlWyKAgGuNNxeUDk_y8vUf5tNoM7K2rz-foyFzB2ID_DlZz4jDLJB4UJfYMwisUVyId1gYKc0g7gW089AohQyqZwzL6-D45hQfHSc0fsqvehHdBl0y3swbcGgmWtmOlRxFQlut3fEfew"
+            alt="Vintage bottle" class="w-full h-[400px] object-cover"/>
+          <div class="caption-overlay absolute inset-0 flex items-end p-8">
+            <div><p class="font-label-caps text-label-caps text-secondary mb-2">VINTAGE</p><h3 class="font-headline-sm text-headline-sm text-soft-ivory">Armagnac Millésime 1992</h3></div>
+          </div>
+        </div>
+        <div class="md:col-span-8 gallery-image-container group rounded-xl overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/AP1WRLs0ySN8cxNRdXenqojPpjvnerIHPDEvDuIABdrSWV0Iapuq-qvFt9uiZNzPLlY1kn8E2zAT9yi1mp7LnqiVwNMA9jxLjzs_rxNRKCwu3O9IJqUcPDIgddI9XnyvGBHxQpfFF6X5VE2BqWLA-frZsoW28xzxQPKDlJndP3H6wS2c3WfkgQHd7E5yyQ9IQBKOewjGqdoCdADDutkWG6FScPL0XJrDMpRVK5DWBeew2rMDYnRsASAs7nRyGZA"
+            alt="Terrace" class="w-full h-[400px] object-cover"/>
+          <div class="caption-overlay absolute inset-0 flex items-end p-8">
+            <div><p class="font-label-caps text-label-caps text-secondary mb-2">EXTERIORS</p><h3 class="font-headline-sm text-headline-sm text-soft-ivory">Riverside Terrace</h3></div>
+          </div>
+        </div>
+        <div class="md:col-span-6 gallery-image-container group rounded-xl overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/AP1WRLu5qazjssrpRzkLspis2-MhroYwfna4YZkpqqzfK0W78pHuC6TSvc1JeUfzPv0uSUxZjIcEporGO6ntAik3Pl8xgZrXxUvCZrJj2jw9aYmvtHRGcUKiF3blOd1_6D__TaFW1b_VIwhnBLeA8Ns2ofIIVsB4uDZmb1WT2uTY4tVIAVtMThrdpyuWjCjh5hjU-VzsQggy5DDE_XiZitX41Qnywv3Or0tgv3UFgbY1mVzLVDFsAnIO_VqazFs"
+            alt="Table setting" class="w-full h-[360px] object-cover"/>
+          <div class="caption-overlay absolute inset-0 flex items-end p-8">
+            <div><p class="font-label-caps text-label-caps text-secondary mb-2">HOSPITALITY</p><h3 class="font-headline-sm text-headline-sm text-soft-ivory">The Art of the Table</h3></div>
+          </div>
+        </div>
+        <div class="md:col-span-6 gallery-image-container group rounded-xl overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/AP1WRLvyFdwSGML1fTcpqcoulaHrv6K7EdfjJ8ubUeQhGY7fluKElJPDR_sIO50VKW6hddgwjNzz_r0dwTZpktxmpMG3ZaZk3_kC17wN8gaGAevoY4MXuxXzP7xKM64Ync9z94DtDci4kmPyA0mcQ6hs_mROixkCS3beDcmHBo_NqNdRdxYAnCa7-WnnCJD9RabKtEgHjM2jKQ-rDJ1SRg13QBgvxTk60ME0TEqHMlh3HEKxiZE9oiWwmojlX2k"
+            alt="Wine racks" class="w-full h-[360px] object-cover"/>
+          <div class="caption-overlay absolute inset-0 flex items-end p-8">
+            <div><p class="font-label-caps text-label-caps text-secondary mb-2">CURATION</p><h3 class="font-headline-sm text-headline-sm text-soft-ivory">Our Library of Flavors</h3></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quote -->
+      <div class="mt-24 text-center max-w-4xl mx-auto border-y border-outline-variant/10 py-16">
+        <span class="material-symbols-outlined text-secondary text-5xl mb-6">format_quote</span>
+        <blockquote class="font-headline-md italic text-soft-ivory text-xl md:text-3xl mb-8 leading-relaxed">
+          "Wine is the only artwork you can drink, and here, every pour tells a story of the soil and the sun."
+        </blockquote>
+        <p class="font-label-caps text-label-caps tracking-[.3em] text-secondary">MARCIN — HEAD SOMMELIER</p>
+      </div>
+    </main>
+
+    <!-- Gallery Footer -->
+    <footer class="w-full bg-surface-container-low border-t border-outline-variant/10">
+      <div class="flex flex-col items-center text-center gap-6 py-12 px-5">
+        <div class="font-headline-sm text-headline-sm text-secondary">LATIONABAR</div>
+        <div class="flex flex-wrap justify-center gap-8">
+          <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all uppercase">Instagram</a>
+          <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all uppercase">Facebook</a>
+          <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all uppercase">Contact</a>
+        </div>
+        <div class="font-body-md text-on-surface-variant/50">BULWAR TADEUSZA KULCZYŃSKIEGO, 50-137 WROCŁAW</div>
+        <div class="font-body-md text-on-surface-variant/50">OPEN DAILY: 16:00 — 02:00</div>
+        <div class="font-label-caps text-label-caps text-on-surface-variant/30">© 2024 LATIONABAR WROCŁAW. ALL RIGHTS RESERVED.</div>
+      </div>
+    </footer>
+  </div><!-- /page-gallery -->
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  LOCATION PAGE                           ║
+       ╚══════════════════════════════════════════╝ -->
+  <div id="page-location" class="page-section">
+    <!-- Hero -->
+    <section class="relative h-[460px] md:h-[580px] flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <div class="w-full h-full bg-cover bg-center transition-transform duration-[10s] hover:scale-110" style="background-image:url('https://lh3.googleusercontent.com/aida-public/AB6AXuACKym4YcWdweIrvdok0Y8yYKCmasEiRHF1fiAHmQepg6NEsxQRsOoPuiqZDqeas9nJ4i8lJyQ-8qb3WvrvKjerfezdI8pGWbVVUKAupGnF4_G_CPNJaQeB7Nz0KJEVSQNqairuwNMtl2VFFAlApmFh_lyAgfN5hJTc3viG5M4DZinqOCMWy_M-Ar3464ED3RbEiMM0wIJTq9s30VYJewr6N7nfw8ffQL_i1McIbkqQsO2fd9veJJnvmAZMcxHADLSLxQqciCnsEt4')"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+      </div>
+      <div class="relative z-10 text-center px-5">
+        <p class="font-label-caps text-label-caps text-secondary mb-4 tracking-[.3em] fade-in">DISCOVER WROCŁAW</p>
+        <h1 class="font-display-lg text-display-lg-mobile md:text-headline-md text-soft-ivory mb-6 fade-in-delay" style="font-size:clamp(36px,5vw,60px)">Visit Lationabar</h1>
+        <div class="w-20 h-px bg-secondary mx-auto fade-in-delay2"></div>
+      </div>
+    </section>
+
+    <div class="max-w-[1280px] mx-auto px-5 md:px-16 py-16 space-y-20">
+      <!-- Map & Info -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Info -->
+        <div class="lg:col-span-4 space-y-10 order-2 lg:order-1">
+          <div>
+            <h3 class="font-label-caps text-label-caps text-secondary mb-4">ADDRESS</h3>
+            <p class="font-headline-sm text-headline-sm text-soft-ivory">Pomorska 1,<br/>50-218 Wrocław, Poland</p>
+          </div>
+          <div>
+            <h3 class="font-label-caps text-label-caps text-secondary mb-4">CONTACT</h3>
+            <div class="flex flex-col gap-3">
+              <a href="tel:+48123456789" class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors inline-flex items-center gap-2">
+                <span class="material-symbols-outlined text-sm">call</span> +48 123 456 789
+              </a>
+              <a href="mailto:hello@lationabar.com" class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-colors inline-flex items-center gap-2">
+                <span class="material-symbols-outlined text-sm">mail</span> hello@lationabar.com
+              </a>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-label-caps text-label-caps text-secondary mb-4">OPENING HOURS</h3>
+            <ul class="font-body-md text-on-surface-variant space-y-3">
+              <li class="flex justify-between border-b border-outline-variant/10 pb-3">
+                <span>Mon — Thu</span><span class="text-soft-ivory">17:00 — 00:00</span>
+              </li>
+              <li class="flex justify-between border-b border-outline-variant/10 pb-3">
+                <span>Fri — Sat</span><span class="text-soft-ivory">17:00 — 02:00</span>
+              </li>
+              <li class="flex justify-between pb-3 text-error/60">
+                <span>Sunday</span><span>Closed</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- Map placeholder -->
+        <div class="lg:col-span-8 order-1 lg:order-2">
+          <div class="relative group overflow-hidden rounded-xl shadow-2xl bg-surface-container" style="aspect-ratio:16/10">
+            <div class="w-full h-full grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700"
+              style="background-image:url('https://lh3.googleusercontent.com/aida-public/AB6AXuBbaClket50YUmTkPZmutHwtD6clHHd23lwjNJddxaDzU687ID6lcX1M5CaVI_yIfoGMiPs2Tbvbbp2Y92hHffpN6GqcQu-wPTexN4XLzISIwpDYIgwZ31Y88gzpmJkEEn9H-EhGuicR9pdjAYbhvyh7oAA2ddTtbMQ9JkCDRMvfAMZd6FbZ0pLaUauq8QTUOE8BvFn4EglK_pqcqCQVGNapsrWOkMfQOHxgOTLub3lSDFcU5twnJujlR8-a9d856azKf9Yg1IM7Sw');background-size:cover;background-position:center;">
+            </div>
+            <div class="absolute inset-0 flex flex-col items-center justify-center p-8">
+              <div class="p-6 glass-panel rounded-xl text-center border border-secondary/20 transform group-hover:translate-y-3 transition-transform">
+                <span class="material-symbols-outlined text-secondary text-4xl mb-3">location_on</span>
+                <h2 class="font-headline-sm text-headline-sm text-soft-ivory mb-2">Find Us</h2>
+                <p class="font-label-caps text-label-caps text-on-surface-variant mb-5">POMORSKA 1, WROCŁAW</p>
+                <button class="bg-secondary text-on-secondary px-8 py-3 font-label-caps text-label-caps rounded-full hover:bg-secondary/80 transition-all shadow-lg flex items-center gap-3 mx-auto">
+                  GET DIRECTIONS <span class="material-symbols-outlined text-sm">near_me</span>
+                </button>
+              </div>
+            </div>
+            <!-- Ping marker -->
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none">
+              <div class="w-4 h-4 bg-secondary rounded-full ping-anim absolute"></div>
+              <div class="w-4 h-4 bg-secondary rounded-full relative shadow-[0_0_20px_rgba(233,195,73,.8)]"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Travel Cards -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="p-8 md:p-10 bg-surface-container-low border border-outline-variant/10 rounded-xl relative overflow-hidden group">
+          <div class="relative z-10">
+            <span class="material-symbols-outlined text-secondary text-3xl mb-5">train</span>
+            <h3 class="font-headline-sm text-headline-sm text-soft-ivory mb-4">Public Transport</h3>
+            <p class="font-body-lg text-body-lg text-on-surface-variant mb-3">We are conveniently located in the heart of the city, accessible by various tram and bus lines.</p>
+            <p class="font-body-md text-on-surface-variant/70 italic">Nearby stops: Pomorska (Trams 15, 7, 70), Dubois (Buses 144, 250).</p>
+          </div>
+          <div class="absolute bottom-0 right-0 p-8 opacity-5 transform group-hover:scale-125 transition-transform">
+            <span class="material-symbols-outlined text-[120px]">directions_bus</span>
+          </div>
+        </div>
+        <div class="p-8 md:p-10 bg-surface-container-low border border-outline-variant/10 rounded-xl relative overflow-hidden group">
+          <div class="relative z-10">
+            <span class="material-symbols-outlined text-secondary text-3xl mb-5">local_parking</span>
+            <h3 class="font-headline-sm text-headline-sm text-soft-ivory mb-4">Valet &amp; Parking</h3>
+            <p class="font-body-lg text-body-lg text-on-surface-variant mb-3">Arrive with ease. We offer private valet services for our guests starting from 18:00 daily.</p>
+            <p class="font-body-md text-on-surface-variant/70 italic">Secure parking at the nearby Marina III facility, just a 2-minute walk away.</p>
+          </div>
+          <div class="absolute bottom-0 right-0 p-8 opacity-5 transform group-hover:scale-125 transition-transform">
+            <span class="material-symbols-outlined text-[120px]">garage</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quote -->
+      <section class="text-center py-8">
+        <p class="font-headline-md italic text-soft-ivory max-w-2xl mx-auto text-xl md:text-2xl leading-relaxed">
+          "The journey is as refined as the destination. We invite you to linger, to converse, and to savor the rhythm of the night."
+        </p>
+        <div class="w-12 h-px bg-secondary mx-auto mt-8"></div>
+      </section>
+    </div>
+
+    <!-- Location Footer -->
+    <footer class="bg-surface-container-low border-t border-outline-variant/10 rounded-t-xl py-12 px-5 flex flex-col items-center text-center gap-6">
+      <span class="font-headline-sm text-headline-sm text-secondary">LATIONABAR</span>
+      <div class="flex flex-wrap justify-center gap-8">
+        <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all">Instagram</a>
+        <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all">Facebook</a>
+        <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all">Privacy Policy</a>
+      </div>
+      <p class="font-body-md text-on-surface-variant max-w-md">Experience the fine art of Latin hospitality in the heart of Wrocław.</p>
+      <p class="font-label-caps text-label-caps text-on-surface-variant/40">© 2024 LATIONABAR WROCŁAW. ALL RIGHTS RESERVED.</p>
+    </footer>
+  </div><!-- /page-location -->
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  RESERVATIONS PAGE                       ║
+       ╚══════════════════════════════════════════╝ -->
+  <div id="page-reservations" class="page-section">
+    <!-- Hero -->
+    <section class="px-5 md:px-16 py-8">
+      <div class="relative w-full overflow-hidden rounded-xl" style="height:clamp(280px,40vh,530px)">
+        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9y2tXr076UoyuFhB_0d-6K16we6E-VSO0-bx5uTvhAwmr71M5CNwceSEwyB4vNsR2-5sjPspYgIFo-c69sL8enEmmP1BUOjyr0nTJZCQKUaqTFRCbfqHicmDUl6A1xrbwMcjyiEtV9S1fvb_aeqMo_Jf5sOUt9U0iXkXPMXQYnYNZ_1bGssIcENkvVrX3sP7kTW93xFzj_LeepTEo2P8hXj1M73MjX-x6ARiPeB2sXk9sJ5eVXdK1HjzKRF-941hYpy7Ce-ccAdQ"
+          class="w-full h-full object-cover" alt="Terrace at dusk"/>
+        <div class="absolute bottom-10 left-10 md:left-14 z-20">
+          <h1 class="font-display-lg text-display-lg-mobile md:text-headline-md text-secondary italic mb-3" style="font-size:clamp(36px,5vw,60px)">Reservations</h1>
+          <p class="font-body-lg text-body-lg max-w-lg text-on-surface-variant">Secure your moment of slow luxury. Whether an intimate evening or a grand celebration, we curate every detail to perfection.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-[1280px] mx-auto px-5 md:px-16 py-16 mb-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-14 items-start">
+        <!-- Form -->
+        <div class="lg:col-span-7 glass-panel p-8 md:p-12 border border-outline-variant/20 rounded-2xl">
+          <h2 class="font-label-caps text-label-caps text-secondary mb-10 flex items-center gap-3">
+            <span class="w-8 h-px bg-secondary"></span> SECURE A TABLE
+          </h2>
+          <form id="reservation-form" class="space-y-10" onsubmit="handleReservation(event)">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+              <div class="form-field flex flex-col">
+                <label class="font-label-caps text-label-caps text-on-surface-variant mb-2">DATE</label>
+                <input type="date" required/>
+              </div>
+              <div class="form-field flex flex-col">
+                <label class="font-label-caps text-label-caps text-on-surface-variant mb-2">TIME</label>
+                <select>
+                  <option>18:00</option><option>19:00</option><option>20:00</option><option>21:00</option><option>22:00</option>
+                </select>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+              <div class="form-field flex flex-col">
+                <label class="font-label-caps text-label-caps text-on-surface-variant mb-2">GUESTS</label>
+                <select>
+                  <option>1 Person</option><option>2 People</option><option>4 People</option><option>6 People</option><option>Private Event</option>
+                </select>
+              </div>
+              <div class="form-field flex flex-col">
+                <label class="font-label-caps text-label-caps text-on-surface-variant mb-2">FULL NAME</label>
+                <input type="text" placeholder="Your Name" required/>
+              </div>
+            </div>
+            <div class="form-field flex flex-col">
+              <label class="font-label-caps text-label-caps text-on-surface-variant mb-2">EMAIL</label>
+              <input type="email" placeholder="your@email.com" required/>
+            </div>
+            <div class="form-field flex flex-col">
+              <label class="font-label-caps text-label-caps text-on-surface-variant mb-2">SPECIAL REQUESTS</label>
+              <textarea rows="3" placeholder="Dietary requirements or special occasions..."></textarea>
+            </div>
+            <button type="submit" id="submit-btn" class="w-full py-5 bg-transparent border border-secondary font-label-caps text-label-caps text-secondary hover:bg-secondary hover:text-background transition-all duration-500 uppercase tracking-widest rounded-sm">
+              CONFIRM RESERVATION
+            </button>
+          </form>
+          <!-- Success message -->
+          <div id="success-msg" class="hidden text-center py-10">
+            <span class="material-symbols-outlined text-secondary text-6xl mb-4">check_circle</span>
+            <h3 class="font-headline-md text-headline-sm text-soft-ivory mb-3">Reservation Confirmed!</h3>
+            <p class="font-body-lg text-on-surface-variant">We'll be in touch shortly to confirm the details. Welcome to Lationabar.</p>
+          </div>
+        </div>
+
+        <!-- Contact + Map -->
+        <div class="lg:col-span-5 space-y-14">
+          <div>
+            <h2 class="font-label-caps text-label-caps text-secondary mb-6 flex items-center gap-3">
+              <span class="w-8 h-px bg-secondary"></span> CONTACT
+            </h2>
+            <div class="space-y-6">
+              <div>
+                <p class="font-label-caps text-label-caps text-on-surface-variant mb-1">ADDRESS</p>
+                <p class="font-headline-sm text-headline-sm italic">Pomorska 1, Wrocław</p>
+              </div>
+              <div>
+                <p class="font-label-caps text-label-caps text-on-surface-variant mb-1">PHONE</p>
+                <p class="font-headline-sm text-headline-sm italic">+48 71 345 67 89</p>
+              </div>
+              <div>
+                <p class="font-label-caps text-label-caps text-on-surface-variant mb-1">EMAIL</p>
+                <p class="font-headline-sm text-headline-sm italic">ciao@lationabar.pl</p>
+              </div>
+            </div>
+          </div>
+          <!-- Map thumbnail -->
+          <div class="relative overflow-hidden rounded-xl border border-outline-variant/20" style="aspect-ratio:1">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbaClket50YUmTkPZmutHwtD6clHHd23lwjNJddxaDzU687ID6lcX1M5CaVI_yIfoGMiPs2Tbvbbp2Y92hHffpN6GqcQu-wPTexN4XLzISIwpDYIgwZ31Y88gzpmJkEEn9H-EhGuicR9pdjAYbhvyh7oAA2ddTtbMQ9JkCDRMvfAMZd6FbZ0pLaUauq8QTUOE8BvFn4EglK_pqcqCQVGNapsrWOkMfQOHxgOTLub3lSDFcU5twnJujlR8-a9d856azKf9Yg1IM7Sw"
+              class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" alt="Wroclaw map"/>
+            <div class="absolute inset-0 bg-background/15 pointer-events-none"></div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+              <div class="w-4 h-4 bg-secondary rounded-full ping-anim absolute"></div>
+              <div class="w-4 h-4 bg-secondary rounded-full relative shadow-[0_0_20px_rgba(233,195,73,.8)]"></div>
+            </div>
+          </div>
+
+          <!-- Atmospheric teaser -->
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5mXpqmjpXWABkmPf6StdwHzgzQ60OsihYPMXzBG8y0dhrddvIA9mCcubPV-RIqp1mPVma_CpFAgUNxEbv24T1B0vybn72Lu_P1OLQeXB68XopImsvYCfm9g9_fH7PCq_wj-Z_8_Fw3kRV90N6jhQlcnL6Fd95CjlR5sknKfib4lO_OA3lWU1Zy8uCVxb6nyEqpS71fZrMQnLr6hgotFxVzYc7ckSUsKvKpCPEC9H3uymhULRgWiseUCPMkENQub9GG7VsjiM1ES4"
+              class="w-full rounded-xl shadow-2xl" alt="Table setting with champagne"/>
+            <div class="mt-6">
+              <h3 class="font-display-lg text-headline-sm italic text-secondary mb-3">A Sensory Escape</h3>
+              <p class="font-body-lg text-body-lg text-on-surface-variant">Inspired by the rhythm of Latin hospitality and the refinement of European culture, an oasis where every glass tells a story.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservations Footer -->
+    <footer class="w-full rounded-t-xl bg-surface-container-low border-t border-outline-variant/10 py-12 px-5 flex flex-col items-center text-center gap-6">
+      <div class="font-headline-sm text-headline-sm text-secondary">LATIONABAR</div>
+      <div class="flex flex-wrap justify-center gap-8">
+        <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all uppercase">Instagram</a>
+        <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all uppercase">Facebook</a>
+        <a href="#" class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-all uppercase">Contact</a>
+      </div>
+      <p class="font-body-md text-on-surface-variant opacity-60">© 2024 LATIONABAR WROCŁAW. ALL RIGHTS RESERVED.</p>
+    </footer>
+  </div><!-- /page-reservations -->
+
+</main><!-- /main -->
+
+<!-- ═══════════════════════════════════════════════════════════════
+     FLOATING ACTION BUTTON (Book)
+═══════════════════════════════════════════════════════════════════ -->
+<button onclick="showSection('reservations')" id="fab" class="hidden md:flex fixed bottom-8 right-8 z-[70] w-16 h-16 bg-secondary text-background rounded-full shadow-2xl items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 group">
+  <span class="material-symbols-outlined text-3xl" style="font-variation-settings:'FILL' 1">calendar_month</span>
+  <span class="absolute right-full mr-4 bg-surface-container text-secondary px-4 py-2 rounded-lg font-label-caps text-label-caps whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none border border-secondary/20">BOOK A TABLE</span>
+</button>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     MOBILE BOTTOM NAVIGATION BAR (Companion Mode)
+═══════════════════════════════════════════════════════════════════ -->
+<nav class="mobile-bottom-bar">
+  <button onclick="showSection('home')" id="mob-home" class="mobile-nav-btn flex-1 flex flex-col items-center justify-center gap-1 py-2 transition-colors" aria-label="Home">
+    <span class="material-symbols-outlined text-on-surface-variant text-2xl">home</span>
+    <span class="nav-label font-label-caps text-[10px] text-on-surface-variant">HOME</span>
+  </button>
+  <button onclick="showSection('menu')" id="mob-menu" class="mobile-nav-btn flex-1 flex flex-col items-center justify-center gap-1 py-2 transition-colors" aria-label="Menu">
+    <span class="material-symbols-outlined text-on-surface-variant text-2xl">restaurant_menu</span>
+    <span class="nav-label font-label-caps text-[10px] text-on-surface-variant">MENU</span>
+  </button>
+  <button onclick="showSection('drinks')" id="mob-drinks" class="mobile-nav-btn flex-1 flex flex-col items-center justify-center gap-1 py-2 transition-colors" aria-label="Drinks">
+    <span class="material-symbols-outlined text-on-surface-variant text-2xl">local_bar</span>
+    <span class="nav-label font-label-caps text-[10px] text-on-surface-variant">DRINKS</span>
+  </button>
+  <button onclick="showSection('gallery')" id="mob-gallery" class="mobile-nav-btn flex-1 flex flex-col items-center justify-center gap-1 py-2 transition-colors" aria-label="Gallery">
+    <span class="material-symbols-outlined text-on-surface-variant text-2xl">photo_library</span>
+    <span class="nav-label font-label-caps text-[10px] text-on-surface-variant">GALLERY</span>
+  </button>
+  <button onclick="showSection('reservations')" id="mob-reservations" class="mobile-nav-btn flex-1 flex flex-col items-center justify-center gap-1 py-2 transition-colors" aria-label="Book">
+    <span class="material-symbols-outlined text-on-surface-variant text-2xl">event_available</span>
+    <span class="nav-label font-label-caps text-[10px] text-on-surface-variant">BOOK</span>
+  </button>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     JAVASCRIPT
+═══════════════════════════════════════════════════════════════════ -->
+<script>
+/* ─── Progress bar ─── */
+function updateProgress(){
+  const bar = document.getElementById('scroll-progress');
+  if(!bar) return;
+  const max = document.body.scrollHeight - window.innerHeight;
+  bar.style.width = (max > 0 ? (window.scrollY / max * 100) : 0) + '%';
+}
+window.addEventListener('scroll', updateProgress, {passive:true});
+
+/* ════════════════════════════════════════
+   PAGE SWITCHING
+   ════════════════════════════════════════ */
+const SECTIONS = ['home','menu','drinks','gallery','location','reservations'];
+let _switchBusy = false;
+
+function showSection(id) {
+  if(_switchBusy) return;
+  _switchBusy = true;
+
+  const outPage = document.querySelector('.page-section.active');
+
+  // Step 1: fade out current page
+  if(outPage && outPage.id !== 'page-'+id){
+    outPage.classList.remove('visible');
+    setTimeout(()=>{
+      doSwitch(id);
+    }, 280);
+  } else {
+    doSwitch(id);
+  }
+}
+
+function doSwitch(id){
+  // Hide all
+  SECTIONS.forEach(s => {
+    const pg = document.getElementById('page-'+s);
+    pg.classList.remove('active','visible');
+    pg.style.display = 'none';
+  });
+
+  // Show + animate target
+  const pg = document.getElementById('page-'+id);
+  pg.style.display = 'block';
+  pg.classList.add('active');
+
+  // Scroll to top instantly on page change to avoid scroll carryover/flash
+  window.scrollTo(0, 0);
+
+  // Trigger fade-in after paint
+  requestAnimationFrame(()=>{
+    requestAnimationFrame(()=>{
+      pg.classList.add('visible');
+      _switchBusy = false;
+    });
+  });
+
+  // Update desktop nav
+  SECTIONS.forEach(s => {
+    const el = document.getElementById('nav-'+s);
+    if(el) { el.classList.remove('active','text-secondary'); el.classList.add('text-on-surface-variant'); }
+  });
+  const activeNav = document.getElementById('nav-'+id);
+  if(activeNav){ activeNav.classList.add('active','text-secondary'); activeNav.classList.remove('text-on-surface-variant'); }
+
+  // Update drawer nav
+  SECTIONS.forEach(s => {
+    const el = document.getElementById('drawer-'+s);
+    if(el){ el.classList.remove('text-secondary','font-bold','border-l-2','border-secondary'); el.classList.add('text-on-surface-variant'); }
+  });
+  const activeDraw = document.getElementById('drawer-'+id);
+  if(activeDraw){ activeDraw.classList.add('text-secondary','font-bold','border-l-2','border-secondary'); activeDraw.classList.remove('text-on-surface-variant'); }
+
+  // Update mobile bottom bar
+  SECTIONS.forEach(s => {
+    const btn = document.getElementById('mob-'+s);
+    if(btn){ btn.classList.remove('active-page'); btn.querySelectorAll('span').forEach(sp=>{ sp.style.color=''; }); }
+  });
+  const activeMob = document.getElementById('mob-'+id);
+  if(activeMob){ activeMob.classList.add('active-page'); activeMob.querySelectorAll('span').forEach(sp=>{ sp.style.color='#e9c349'; }); }
+
+  // Trigger reveals in new page with stagger
+  setTimeout(triggerReveal, 120);
+  setTimeout(triggerReveal, 400);
+}
+
+/* ─── Drawer ─── */
+document.getElementById('menu-toggle').addEventListener('click',()=>{
+  document.getElementById('nav-drawer').classList.add('open');
+  document.getElementById('drawer-overlay').style.opacity='1';
+  document.getElementById('drawer-overlay').style.pointerEvents='auto';
+  document.body.style.overflow='hidden';
+});
+function closeDrawer(){
+  document.getElementById('nav-drawer').classList.remove('open');
+  document.getElementById('drawer-overlay').style.opacity='0';
+  document.getElementById('drawer-overlay').style.pointerEvents='none';
+  document.body.style.overflow='';
+}
+document.getElementById('close-drawer').addEventListener('click',closeDrawer);
+document.getElementById('drawer-overlay').addEventListener('click',closeDrawer);
+
+/* ─── Scroll-based nav shrink ─── */
+window.addEventListener('scroll',()=>{
+  const nav = document.getElementById('top-nav');
+  if(window.scrollY>60){ nav.classList.add('py-2'); nav.classList.remove('py-4'); }
+  else{ nav.classList.remove('py-2'); nav.classList.add('py-4'); }
+  triggerReveal();
+});
+
+/* ─── Reveal on scroll ─── */
+function triggerReveal(){
+  document.querySelectorAll('.page-section.active .reveal, .page-section.visible .reveal').forEach((el,i)=>{
+    const rect = el.getBoundingClientRect();
+    if(rect.top < window.innerHeight - 80){
+      // Stagger reveals slightly
+      setTimeout(()=> el.classList.add('active'), i * 40);
+    }
+  });
+}
+triggerReveal();
+window.addEventListener('scroll', triggerReveal, {passive:true});
+
+/* ─── Intersection Observer for reveals ─── */
+const revObs = new IntersectionObserver((entries)=>{
+  entries.forEach((e,i)=>{
+    if(e.isIntersecting){
+      setTimeout(()=> e.target.classList.add('active'), i * 50);
+    }
+  });
+},{threshold:0.08, rootMargin:'0px 0px -50px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>revObs.observe(el));
+
+/* ─── Reservation form ─── */
+function handleReservation(e){
+  e.preventDefault();
+  const form = document.getElementById('reservation-form');
+  const msg = document.getElementById('success-msg');
+  const btn = document.getElementById('submit-btn');
+  btn.textContent = 'CONFIRMING...';
+  btn.disabled = true;
+  setTimeout(()=>{
+    form.style.display='none';
+    msg.classList.remove('hidden');
+  },1200);
+}
+
+/* ─── Form label animation ─── */
+document.querySelectorAll('.form-field input, .form-field select, .form-field textarea').forEach(el=>{
+  el.addEventListener('focus',()=>{ const lbl=el.previousElementSibling; if(lbl) lbl.style.color='#e9c349'; });
+  el.addEventListener('blur',()=>{ const lbl=el.previousElementSibling; if(lbl) lbl.style.color='#c2c7ca'; });
+});
+
+/* ─── Init: show home ─── */
+doSwitch('home');
+_switchBusy = false;
+</script>
+
+</body>
+</html>

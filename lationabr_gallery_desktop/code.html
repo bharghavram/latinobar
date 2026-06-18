@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | Lationabr Wrocław</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#0a1328",
+                    "inverse-on-surface": "#283046",
+                    "on-secondary-fixed-variant": "#574500",
+                    "primary": "#aecbd8",
+                    "inverse-surface": "#dae2ff",
+                    "surface-container-highest": "#2c344b",
+                    "secondary": "#e9c349",
+                    "on-background": "#dae2ff",
+                    "error-container": "#93000a",
+                    "surface-container-lowest": "#050d22",
+                    "on-tertiary-fixed": "#2d1604",
+                    "on-secondary-container": "#342800",
+                    "on-tertiary-container": "#4c311c",
+                    "secondary-fixed": "#ffe088",
+                    "secondary-container": "#af8d11",
+                    "tertiary": "#e9bea1",
+                    "on-primary-container": "#1e3b45",
+                    "surface-bright": "#31394f",
+                    "surface-variant": "#2c344b",
+                    "inverse-primary": "#46626d",
+                    "primary-container": "#88a5b1",
+                    "on-primary": "#17343e",
+                    "terracotta-accent": "#A35C44",
+                    "tertiary-fixed": "#ffdcc5",
+                    "surface-dim": "#0a1328",
+                    "on-primary-fixed-variant": "#2f4b55",
+                    "primary-fixed": "#c9e7f4",
+                    "outline": "#8c9295",
+                    "on-tertiary": "#452a16",
+                    "on-surface": "#dae2ff",
+                    "soft-ivory": "#F8F8F8",
+                    "on-primary-fixed": "#001f28",
+                    "outline-variant": "#42484a",
+                    "surface-container-low": "#131b30",
+                    "surface-container": "#171f34",
+                    "on-secondary": "#3c2f00",
+                    "on-surface-variant": "#c2c7ca",
+                    "deep-slate": "#1A1F2B",
+                    "surface-container-high": "#21293f",
+                    "on-error": "#690005",
+                    "tertiary-container": "#c0987d",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#e9bea1",
+                    "error": "#ffb4ab",
+                    "primary-fixed-dim": "#aecbd8",
+                    "on-secondary-fixed": "#241a00",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-tertiary-fixed-variant": "#5e402a",
+                    "surface-tint": "#aecbd8",
+                    "surface": "#0a1328"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "margin-desktop": "64px",
+                    "section-gap": "120px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Montserrat"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "headline-sm": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "label-caps": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "300"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0a1328;
+            color: #dae2ff;
+            -webkit-font-smoothing: antialiased;
+        }
+        .glass-nav {
+            background: rgba(10, 19, 40, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        .gallery-item {
+            overflow: hidden;
+            position: relative;
+            transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .gallery-item img {
+            transition: transform 1.2s cubic-bezier(0.15, 0, 0.15, 1);
+            filter: grayscale(20%);
+        }
+        .gallery-item:hover img {
+            transform: scale(1.08);
+            filter: grayscale(0%);
+        }
+        .line-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #42484a, transparent);
+            width: 80%;
+            margin: 0 auto;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="fixed w-full top-0 left-0 z-50 bg-background/80 backdrop-blur-xl border-b border-outline-variant/30">
+<nav class="flex justify-between items-center px-margin-desktop py-unit max-w-container-max mx-auto h-20">
+<div class="font-headline-md text-headline-md text-secondary uppercase tracking-tighter cursor-pointer">
+                Lationabr
+            </div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">The Experience</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Wine Menu</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Spirit List</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Private Events</a>
+<a class="font-body-md text-body-md tracking-widest text-secondary border-b-2 border-secondary pb-1" href="#">Gallery</a>
+</div>
+<button class="bg-transparent border border-secondary text-secondary px-8 py-2 font-label-caps uppercase hover:bg-secondary hover:text-background transition-all duration-300 active:scale-95">
+                Book Now
+            </button>
+</nav>
+</header>
+<main class="pt-40">
+<!-- Hero Title Section -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-20">
+<div class="flex flex-col md:flex-row items-baseline justify-between gap-gutter">
+<div class="max-w-2xl">
+<span class="font-label-caps text-secondary block mb-4 uppercase">Visual Journey</span>
+<h1 class="font-display-lg text-display-lg italic leading-tight">The Atmosphere</h1>
+</div>
+<div class="max-w-sm">
+<p class="font-body-lg text-body-lg text-on-surface-variant italic border-l-2 border-secondary/30 pl-6 py-2">
+                        "Wine is the only artwork you can drink, and here, we provide the perfect frame for every vintage."
+                    </p>
+<span class="font-label-caps text-on-surface text-[10px] uppercase mt-4 block text-right tracking-[0.2em]">— Marek J., Head Sommelier</span>
+</div>
+</div>
+</section>
+<!-- Gallery Grid -->
+<section class="px-margin-desktop max-w-container-max mx-auto pb-section-gap">
+<div class="masonry-grid">
+<!-- Main Header/Interior -->
+<div class="col-span-12 md:col-span-8 gallery-item aspect-[16/9]">
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLt64-xKmKMqfsojWxS7D8yDGVz5CqxIW3DB-AC1mo0X46-Z85BaL45c5AqaJsaZ9JDJJ34CykvhdrUUuukHRjVWcHYu1uVTZFSQdEdqozQCVDsQNm2ARKfUZ0aiPj9x_S-R9o0HcGwNZP13eyD0B9_73lvwvCbvP9JCkP1S3fGNbn0hZ1nOKBHfk8b6oHv4X4s6vtLhWceqP8LteblxaIIubCWK3E5mqJfQCVl4_MsNKPCjnaZVCiR2gA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent"></div>
+</div>
+<!-- Terrace View / Vertical -->
+<div class="col-span-12 md:col-span-4 gallery-item aspect-[3/4] md:row-span-2">
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsv42vS83BMfdGtq7wjZRDm3-sz92DNGgcHJMvZEVkgsuy_z6QzEzvRt_hiynVGQqgYpdbm_1sYeKaWmQD5GPfsM9ZPGlqdz8F_JhLDS-N39zan63WdRsucFdtK1nkckNHx2Jb-1CXkYHMokIeZQorRUJz3aebOu6UHexKMQ_PoTCsOEk3_gIKhTMjHLy7rEln31p2jU9PFCv4hzO6UDao2RUsdbvS8rEMuZffKl7n2CMcKDdBOYLi9KQ"/>
+</div>
+<!-- Winery Detail -->
+<div class="col-span-12 md:col-span-4 gallery-item aspect-square">
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuN_ICQbVOZ_EKgFn0yA213aIo-fS2SxhoG-g4lghj9pM_fRVCJGYJahK9gJiG9LZjAJmemtLFgDmW6FDxP7jUbv5w-Qj_-B5QfP_ETIGDI_NMQUiRQxPaxvZxoJMvsvy3l_lWS1YNvi57OsnBOXlcU63UPwVx-z3V_r8SdNfnJSzgvjqBIXgKhNr9Lw7jK5WdbsLco-RBIIvgxh2mWzHfUEiyQ5M6oJVHTlF2ETuWVJj93g8WCd4hPQw"/>
+</div>
+<!-- Detail Shot / Close up -->
+<div class="col-span-12 md:col-span-4 gallery-item aspect-square">
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLu5qazjssrpRzkLspis2-MhroYwfna4YZkpqqzfK0W78pHuC6TSvc1JeUfzPv0uSUxZjIcEporGO6ntAik3Pl8xgZrXxUvCZrJj2jw9aYmvtHRGcUKiF3blOd1_6D__TaFW1b_VIwhnBLeA8Ns2ofIIVsB4uDZmb1WT2uTY4tVIAVtMThrdpyuWjCjh5hjU-VzsQggy5DDE_XiZitX41Qnywv3Or0tgv3UFgbY1mVzLVDFsAnIO_VqazFs"/>
+</div>
+<!-- Bar Atmosphere -->
+<div class="col-span-12 md:col-span-7 gallery-item aspect-[16/10]">
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLunpKI-khdoJuv6PAbk2uuljiDzJitODra5kQ3EJ7wNJzp3a37S7zm9RJjfwYqjjjWzVegphtaSdo2aC6R1LAPARJqfUhHgLrpLCEh_GGPjxhslGzKFWbzdbXn4U8RYTrfD72kCukH9q1_GfyAsgAQYEqYFNYQTuudf2GYw5IHIyhbItnq1ctyfHyW4MI34_Y45nfujQlZ_t0DULNNS7uRUn6PIIUl5Z_TBYfjjr_GHs0EJkPVMC02PCMA"/>
+</div>
+<!-- Small detail -->
+<div class="col-span-12 md:col-span-5 gallery-item aspect-[16/10]">
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLs0ySN8cxNRdXenqojPpjvnerIHPDEvDuIABdrSWV0Iapuq-qvFt9uiZNzPLlY1kn8E2zAT9yi1mp7LnqiVwNMA9jxLjzs_rxNRKCwu3O9IJqUcPDIgddI9XnyvGBHxQpfFF6X5VE2BqWLA-frZsoW28xzxQPKDlJndP3H6wS2c3WfkgQHd7E5yyQ9IQBKOewjGqdoCdADDutkWG6FScPL0XJrDMpRVK5DWBeew2rMDYnRsASAs7nRyGZA"/>
+</div>
+</div>
+</section>
+<!-- Atmospheric Quote Break -->
+<section class="py-section-gap bg-surface-container-low/30 relative overflow-hidden">
+<div class="absolute -left-20 top-0 text-[20rem] font-display-lg text-white/5 pointer-events-none select-none">“</div>
+<div class="max-w-3xl mx-auto text-center px-margin-mobile relative z-10">
+<h2 class="font-headline-md text-headline-md text-primary mb-8 italic">Curating moments of stillness in a rhythmic world.</h2>
+<div class="line-divider mb-8"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto">
+                    From the amber glow of our vintage spirits to the cool, crisp reflection of a Riverside terrace evening, Lationabr is designed to be felt as much as it is seen.
+                </p>
+</div>
+</section>
+<!-- Final Call to Action -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto text-center">
+<div class="flex flex-col items-center">
+<span class="font-label-caps text-secondary mb-6 tracking-[0.3em]">RESERVATIONS</span>
+<h3 class="font-display-lg text-display-lg mb-12">Experience Lationabr</h3>
+<div class="flex gap-gutter">
+<button class="px-12 py-4 bg-secondary text-background font-label-caps uppercase hover:bg-secondary-fixed transition-colors active:scale-95">Book a Table</button>
+<button class="px-12 py-4 border border-outline text-on-surface font-label-caps uppercase hover:border-secondary transition-colors active:scale-95">Our Story</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full py-section-gap border-t border-surface-container-low">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-desktop gap-gutter max-w-container-max mx-auto">
+<div class="space-y-6">
+<div class="font-display-lg text-display-lg text-secondary italic">Lationabr</div>
+<p class="text-on-surface-variant font-body-md max-w-xs">
+                    Crafting the intersection of Latin warmth and European precision in the heart of Wrocław.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-x-24 gap-y-4">
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-primary/50 text-[10px] uppercase tracking-widest mb-2">Explore</span>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100" href="#">Contact Us</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100" href="#">Careers</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-primary/50 text-[10px] uppercase tracking-widest mb-2">Social</span>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100" href="#">Instagram</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100" href="#">Facebook</a>
+</div>
+</div>
+</div>
+<div class="mt-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="line-divider opacity-20 mb-8"></div>
+<p class="text-on-surface-variant font-label-caps text-center text-[10px] tracking-widest">
+                © 2024 Lationabr Wrocław. All rights reserved.
+            </p>
+</div>
+</footer>
+<!-- Persistent Reservation Widget (FAB) -->
+<button class="fixed bottom-margin-desktop right-margin-desktop w-16 h-16 bg-secondary text-background rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-90 transition-all duration-300 z-[60]">
+<span class="material-symbols-outlined text-[32px]">calendar_today</span>
+</button>
+<script>
+        // Subtle Parallax & Intersection Animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const items = document.querySelectorAll('.gallery-item');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            items.forEach(item => {
+                item.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-1000');
+                observer.observe(item);
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Cellar &amp; The Bar | Lationabr</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#0a1328",
+                    "inverse-on-surface": "#283046",
+                    "on-secondary-fixed-variant": "#574500",
+                    "primary": "#aecbd8",
+                    "inverse-surface": "#dae2ff",
+                    "surface-container-highest": "#2c344b",
+                    "secondary": "#e9c349",
+                    "on-background": "#dae2ff",
+                    "error-container": "#93000a",
+                    "surface-container-lowest": "#050d22",
+                    "on-tertiary-fixed": "#2d1604",
+                    "on-secondary-container": "#342800",
+                    "on-tertiary-container": "#4c311c",
+                    "secondary-fixed": "#ffe088",
+                    "secondary-container": "#af8d11",
+                    "tertiary": "#e9bea1",
+                    "on-primary-container": "#1e3b45",
+                    "surface-bright": "#31394f",
+                    "surface-variant": "#2c344b",
+                    "inverse-primary": "#46626d",
+                    "primary-container": "#88a5b1",
+                    "on-primary": "#17343e",
+                    "terracotta-accent": "#A35C44",
+                    "tertiary-fixed": "#ffdcc5",
+                    "surface-dim": "#0a1328",
+                    "on-primary-fixed-variant": "#2f4b55",
+                    "primary-fixed": "#c9e7f4",
+                    "outline": "#8c9295",
+                    "on-tertiary": "#452a16",
+                    "on-surface": "#dae2ff",
+                    "soft-ivory": "#F8F8F8",
+                    "on-primary-fixed": "#001f28",
+                    "outline-variant": "#42484a",
+                    "surface-container-low": "#131b30",
+                    "surface-container": "#171f34",
+                    "on-secondary": "#3c2f00",
+                    "on-surface-variant": "#c2c7ca",
+                    "deep-slate": "#1A1F2B",
+                    "surface-container-high": "#21293f",
+                    "on-error": "#690005",
+                    "tertiary-container": "#c0987d",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#e9bea1",
+                    "error": "#ffb4ab",
+                    "primary-fixed-dim": "#aecbd8",
+                    "on-secondary-fixed": "#241a00",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-tertiary-fixed-variant": "#5e402a",
+                    "surface-tint": "#aecbd8",
+                    "surface": "#0a1328"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "margin-desktop": "64px",
+                    "section-gap": "120px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Montserrat"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "headline-sm": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "label-caps": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "300"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(10, 19, 40, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(10,19,40,0.3) 0%, rgba(10,19,40,1) 100%);
+        }
+        .menu-underline {
+            background: linear-gradient(to right, transparent, #e9c349 50%, transparent);
+            height: 1px;
+            width: 100%;
+            opacity: 0.2;
+        }
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .scroll-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #0a1328; }
+        ::-webkit-scrollbar-thumb { background: #e9c349; border-radius: 2px; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed w-full top-0 left-0 z-50 bg-background/80 backdrop-blur-xl border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-margin-desktop py-unit max-w-container-max mx-auto h-20">
+<div class="font-headline-md text-headline-md text-secondary uppercase tracking-tighter cursor-pointer">
+                Lationabr
+            </div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">The Experience</a>
+<a class="font-body-md text-body-md tracking-widest text-secondary border-b-2 border-secondary pb-1" href="#">Wine Menu</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Spirit List</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Private Events</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Gallery</a>
+</div>
+<button class="border border-secondary px-6 py-2 font-label-caps text-label-caps text-secondary hover:bg-secondary hover:text-background transition-all duration-300 scale-95 active:duration-75">
+                Book Now
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida/AP1WRLt64-xKmKMqfsojWxS7D8yDGVz5CqxIW3DB-AC1mo0X46-Z85BaL45c5AqaJsaZ9JDJJ34CykvhdrUUuukHRjVWcHYu1uVTZFSQdEdqozQCVDsQNm2ARKfUZ0aiPj9x_S-R9o0HcGwNZP13eyD0B9_73lvwvCbvP9JCkP1S3fGNbn0hZ1nOKBHfk8b6oHv4X4s6vtLhWceqP8LteblxaIIubCWK3E5mqJfQCVl4_MsNKPCjnaZVCiR2gA')"></div>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block tracking-[0.4em] uppercase">Sommelier Selection</span>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-6 max-w-4xl mx-auto leading-tight">
+                The Cellar &amp; The Bar
+            </h1>
+<div class="w-24 h-px bg-secondary/50 mx-auto mb-8"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                An curated anthology of old-world vintages and rare Latin-inspired spirits, curated for those who find rhythm in every pour.
+            </p>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce cursor-pointer">
+<span class="material-symbols-outlined text-secondary text-4xl">expand_more</span>
+</div>
+</section>
+<main class="max-w-container-max mx-auto px-margin-desktop space-y-section-gap pb-section-gap">
+<!-- Category Filter (Floating micro-interaction) -->
+<div class="flex justify-center sticky top-24 z-40 py-4">
+<div class="glass-panel border border-outline-variant/20 rounded-full px-8 py-3 flex gap-8 items-center">
+<a class="font-label-caps text-label-caps text-secondary hover:opacity-100 opacity-70 transition-all" href="#reds">THE REDS</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-all" href="#sparkle">THE SPARKLE</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-all" href="#cocktails">LATIN SPIRITS</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-all" href="#whisky">THE VAULT</a>
+</div>
+</div>
+<!-- Section: The Reds -->
+<section class="scroll-reveal grid grid-cols-1 md:grid-cols-12 gap-gutter items-center" id="reds">
+<div class="md:col-span-5 order-2 md:order-1">
+<span class="font-label-caps text-label-caps text-secondary block mb-4">ESTATE BOTTLED</span>
+<h2 class="font-display-lg text-headline-md md:text-display-lg text-on-surface mb-8 italic">The Reds</h2>
+<div class="space-y-8">
+<div class="group cursor-pointer">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">Barolo Riserva, 2015</h3>
+<span class="font-body-md text-secondary italic">€145</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic mb-4">Piedmont, Italy • Bold tannins with notes of tar and roses.</p>
+<div class="menu-underline"></div>
+</div>
+<div class="group cursor-pointer">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">Malbec 'Gran Reserva'</h3>
+<span class="font-body-md text-secondary italic">€82</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic mb-4">Mendoza, Argentina • Deep violet, dark plum and chocolate notes.</p>
+<div class="menu-underline"></div>
+</div>
+<div class="group cursor-pointer">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-secondary transition-colors">Châteauneuf-du-Pape</h3>
+<span class="font-body-md text-secondary italic">€118</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic mb-4">Rhône Valley, France • Spiced berries with a silky finish.</p>
+<div class="menu-underline"></div>
+</div>
+</div>
+<button class="mt-12 group flex items-center gap-4 text-secondary font-label-caps">
+<span>Explore Full Red Menu</span>
+<span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="md:col-span-7 order-1 md:order-2">
+<div class="relative group overflow-hidden rounded-lg">
+<img alt="Rich red wine being poured into a large crystal glass" class="w-full h-auto object-cover grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLtaeRjAHtEi9PwiigXPAMtlqaedI8efZWbF70flRW3-8EQwL0I0cv5_jrIGINlmB_XMEBuZOfQR88oHb0qsgcvvcgBlD5spxmuZ7kKt3_WVAn_Xc_iItKoLx-PG1RSrlWfXIVGJZRO3LuG8gC-OOt5x4hAvWj_jmL_rK5QOo1gbCAjFeOD12rBYQ0vOM0nUDheadkKF-xy2KglSWLCOQ6iqP65TU4Xjb9-3K-eGzou2UWO6LrX70LOJ-UU"/>
+<div class="absolute inset-0 border-[12px] border-background/20 pointer-events-none"></div>
+</div>
+</div>
+</section>
+<!-- Section: The Sparkle (Bento/Asymmetric Layout) -->
+<section class="scroll-reveal" id="sparkle">
+<div class="text-center mb-section-gap">
+<span class="font-label-caps text-label-caps text-secondary block mb-4 uppercase tracking-widest">Celebration &amp; Effervescence</span>
+<h2 class="font-display-lg text-headline-md md:text-display-lg text-on-surface italic">The Sparkle</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+<div class="relative">
+<div class="absolute -top-12 -left-12 w-64 h-64 border border-secondary/10 -z-10"></div>
+<img alt="Elegant champagne bottle in a silver ice bucket" class="w-full max-w-md mx-auto rounded-xl shadow-2xl" src="https://lh3.googleusercontent.com/aida/AP1WRLuFv-OG-xK9OMzB8OQe2k6boM40ygrkOl41ixPeVjh7MQiQQQiFNZ_NcAL8zzpK6K6EKocK3BMZK7zQt-UNOJrgttwdEIxE7gzjx1UFCwLJ6dNTwpUalZfB_qgZtuznEaTNOujIAcKtra-zipXrGReieUoI5x6FJYfh-DGIdIESA2qswkrdecO6eaebOh38kQje6vYC7yeSujDhYLVlOqjUZpLVy481yAmDmQveCrTRSI-bI3lFqyUq2Qw"/>
+</div>
+<div>
+<div class="space-y-12">
+<div class="border-l-2 border-secondary/30 pl-8">
+<h4 class="font-headline-sm text-secondary mb-2">Ruinart Blanc de Blancs</h4>
+<p class="font-body-md text-on-surface-variant mb-4">The emblem of Ruinart taste. Very intense on the nose, with notes of fresh fruit, particularly citrus.</p>
+<span class="font-label-caps text-secondary">Bottle: €160 | Glass: €28</span>
+</div>
+<div class="border-l-2 border-outline-variant/30 pl-8 opacity-60 hover:opacity-100 transition-opacity cursor-pointer">
+<h4 class="font-headline-sm text-on-surface mb-2">Dom Pérignon Vintage</h4>
+<p class="font-body-md text-on-surface-variant mb-4">Precision and intensity. A perfect balance between ripeness and acidity.</p>
+<span class="font-label-caps text-secondary">Bottle: €380</span>
+</div>
+<div class="border-l-2 border-outline-variant/30 pl-8 opacity-60 hover:opacity-100 transition-opacity cursor-pointer">
+<h4 class="font-headline-sm text-on-surface mb-2">Veuve Clicquot Yellow Label</h4>
+<p class="font-body-md text-on-surface-variant mb-4">Strength and silkiness, a symbol of Pinot Noir's dominance.</p>
+<span class="font-label-caps text-secondary">Bottle: €110</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Cocktail Latin-Spirits -->
+<section class="scroll-reveal bg-surface-container-low p-margin-desktop rounded-xl relative overflow-hidden" id="cocktails">
+<!-- Decorative BG -->
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[300px] text-secondary -rotate-12 translate-x-20" style="font-variation-settings: 'FILL' 1;">local_bar</span>
+</div>
+<div class="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="md:col-span-1">
+<h2 class="font-display-lg text-headline-md text-secondary mb-6 italic">Latin Spirits</h2>
+<p class="font-body-md text-on-surface-variant leading-relaxed mb-8">
+                        Our cocktail program celebrates the rhythmic soul of Latin America. From artisanal Mezcals to aged Rums, every drink is a narrative.
+                    </p>
+<button class="bg-secondary text-background font-label-caps px-8 py-3 rounded-full hover:bg-secondary-fixed transition-colors">
+                        View Cocktail Book
+                    </button>
+</div>
+<div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div class="bg-background/40 p-8 rounded-lg border border-outline-variant/20 hover:border-secondary/40 transition-all group">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-secondary text-3xl">flare</span>
+<span class="font-body-md text-secondary">€18</span>
+</div>
+<h4 class="font-headline-sm text-on-surface mb-2 group-hover:text-secondary">Oaxaca Sunset</h4>
+<p class="font-body-md text-on-surface-variant text-sm italic">Mezcal, Hibiscus, Agave, Chili-infused Rim.</p>
+</div>
+<div class="bg-background/40 p-8 rounded-lg border border-outline-variant/20 hover:border-secondary/40 transition-all group">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-secondary text-3xl">eco</span>
+<span class="font-body-md text-secondary">€16</span>
+</div>
+<h4 class="font-headline-sm text-on-surface mb-2 group-hover:text-secondary">Verde Pisco</h4>
+<p class="font-body-md text-on-surface-variant text-sm italic">Pisco Acholado, Basil, Lime, Egg White froth.</p>
+</div>
+<div class="bg-background/40 p-8 rounded-lg border border-outline-variant/20 hover:border-secondary/40 transition-all group">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-secondary text-3xl">grain</span>
+<span class="font-body-md text-secondary">€22</span>
+</div>
+<h4 class="font-headline-sm text-on-surface mb-2 group-hover:text-secondary">The Centenario</h4>
+<p class="font-body-md text-on-surface-variant text-sm italic">23-year Rum, Chocolate Bitters, Smoked Oak.</p>
+</div>
+<div class="bg-background/40 p-8 rounded-lg border border-outline-variant/20 hover:border-secondary/40 transition-all group">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-secondary text-3xl">water_drop</span>
+<span class="font-body-md text-secondary">€15</span>
+</div>
+<h4 class="font-headline-sm text-on-surface mb-2 group-hover:text-secondary">Lationa Spritz</h4>
+<p class="font-body-md text-on-surface-variant text-sm italic">Prosecco, Elderflower, Mint, Splash of Soda.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Persistent FAB -->
+<button class="fixed bottom-margin-desktop right-margin-desktop z-50 bg-secondary text-background p-4 rounded-full shadow-xl hover:scale-110 active:scale-95 transition-all duration-300">
+<span class="material-symbols-outlined">calendar_today</span>
+</button>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full py-section-gap border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-desktop gap-gutter max-w-container-max mx-auto">
+<div class="space-y-6 max-w-xs">
+<div class="font-display-lg text-display-lg text-secondary italic">Lationabr</div>
+<p class="font-body-md text-on-surface-variant">Where the finesse of the cellar meets the passion of the Latin soul. An unforgettable sensory journey.</p>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-secondary">Explore</span>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all" href="#">Contact Us</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all" href="#">Privacy Policy</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all" href="#">Careers</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-secondary">Connect</span>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Social: Instagram</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Social: Facebook</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Newsletter</a>
+</div>
+</div>
+<div class="space-y-4">
+<span class="font-label-caps text-secondary">Opening Hours</span>
+<p class="font-body-md text-on-surface-variant">Mon - Thu: 17:00 - 00:00</p>
+<p class="font-body-md text-on-surface-variant">Fri - Sat: 17:00 - 02:00</p>
+<p class="font-body-md text-on-surface-variant">Sun: Closed</p>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop mt-12 pt-8 border-t border-outline-variant/10 text-on-surface-variant text-sm">
+            © 2024 Lationabr Wrocław. All rights reserved.
+        </div>
+</footer>
+<script>
+        // Simple scroll reveal observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+
+        // Smooth scroll for nav
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>

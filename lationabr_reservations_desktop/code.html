@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reservations | Lationabr Wrocław</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#0a1328",
+                        "inverse-on-surface": "#283046",
+                        "on-secondary-fixed-variant": "#574500",
+                        "primary": "#aecbd8",
+                        "inverse-surface": "#dae2ff",
+                        "surface-container-highest": "#2c344b",
+                        "secondary": "#e9c349",
+                        "on-background": "#dae2ff",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#050d22",
+                        "on-tertiary-fixed": "#2d1604",
+                        "on-secondary-container": "#342800",
+                        "on-tertiary-container": "#4c311c",
+                        "secondary-fixed": "#ffe088",
+                        "secondary-container": "#af8d11",
+                        "tertiary": "#e9bea1",
+                        "on-primary-container": "#1e3b45",
+                        "surface-bright": "#31394f",
+                        "surface-variant": "#2c344b",
+                        "inverse-primary": "#46626d",
+                        "primary-container": "#88a5b1",
+                        "on-primary": "#17343e",
+                        "terracotta-accent": "#A35C44",
+                        "tertiary-fixed": "#ffdcc5",
+                        "surface-dim": "#0a1328",
+                        "on-primary-fixed-variant": "#2f4b55",
+                        "primary-fixed": "#c9e7f4",
+                        "outline": "#8c9295",
+                        "on-tertiary": "#452a16",
+                        "on-surface": "#dae2ff",
+                        "soft-ivory": "#F8F8F8",
+                        "on-primary-fixed": "#001f28",
+                        "outline-variant": "#42484a",
+                        "surface-container-low": "#131b30",
+                        "surface-container": "#171f34",
+                        "on-secondary": "#3c2f00",
+                        "on-surface-variant": "#c2c7ca",
+                        "deep-slate": "#1A1F2B",
+                        "surface-container-high": "#21293f",
+                        "on-error": "#690005",
+                        "tertiary-container": "#c0987d",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#e9bea1",
+                        "error": "#ffb4ab",
+                        "primary-fixed-dim": "#aecbd8",
+                        "on-secondary-fixed": "#241a00",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-tertiary-fixed-variant": "#5e402a",
+                        "surface-tint": "#aecbd8",
+                        "surface": "#0a1328"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "margin-desktop": "64px",
+                        "section-gap": "120px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Montserrat"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Montserrat"],
+                        "headline-sm": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "label-caps": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "300"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-panel {
+            background: rgba(10, 19, 40, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        input:-webkit-autofill,
+        input:-webkit-autofill:hover, 
+        input:-webkit-autofill:focus {
+            -webkit-text-fill-color: #dae2ff;
+            -webkit-box-shadow: 0 0 0px 1000px #0a1328 inset;
+            transition: background-color 5000s ease-in-out 0s;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary/30 selection:text-secondary">
+<!-- Top Navigation Bar -->
+<nav class="fixed w-full top-0 left-0 z-50 bg-background/80 backdrop-blur-xl border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-margin-desktop py-unit max-w-container-max mx-auto h-20">
+<div class="font-headline-md text-headline-md text-secondary uppercase tracking-tighter">Lationabr</div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">The Experience</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Wine Menu</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Spirit List</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Private Events</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Gallery</a>
+</div>
+<button class="bg-transparent border border-secondary text-secondary px-6 py-2 font-label-caps uppercase hover:bg-secondary hover:text-background transition-all duration-300 active:scale-95">
+                Book Now
+            </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<header class="relative w-full h-[60vh] overflow-hidden flex items-center justify-center">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-1000 hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida/AP1WRLvc6P_l1r5OphSp_viG6Mgue9CcdonQcp0M8ud65qmYDr3lTKJhh8LskgoMM7TdjEZKeuWzmvbur_PMwI-BDp6zvU_R2UuMbC_gus00Uo6TMA_V7gEUOsNy1tCMUc7dzozili6HGYvtQvrtKNUQLpFcNbyACIadYtkVuT2R-bkfigWRETWCvflcvD3OBc72I9rppFocy9bakllwiPyV4nIDowmuj1jwptTiU9vXp-09ECbKIDqvxfhsF_k')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-b from-background/40 via-background/60 to-background"></div>
+</div>
+<div class="relative z-10 text-center max-w-2xl px-margin-mobile">
+<span class="font-label-caps text-secondary mb-4 block animate-fade-in">RESERVATIONS</span>
+<h1 class="font-display-lg text-display-lg text-secondary italic mb-6">Secure Your Table</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Experience the art of slow luxury and Latin-inspired hospitality in the heart of Wrocław.</p>
+</div>
+</header>
+<!-- Reservation & Contact Grid -->
+<section class="max-w-container-max mx-auto px-margin-desktop py-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+<!-- Left: Reservation Form -->
+<div class="space-y-12">
+<div class="border-l border-secondary/30 pl-8">
+<h2 class="font-headline-md text-headline-md text-secondary mb-4">Book an Experience</h2>
+<p class="font-body-md text-on-surface-variant">Join us for an evening of curated wines and spirits. For parties larger than 8, please contact us directly via email.</p>
+</div>
+<form class="space-y-10">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="group relative">
+<label class="font-label-caps text-on-surface-variant group-focus-within:text-secondary transition-colors">FULL NAME</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-on-surface focus:ring-0 focus:border-secondary placeholder:text-on-surface-variant/40 transition-all font-body-md" placeholder="Your Name" type="text"/>
+</div>
+<div class="group relative">
+<label class="font-label-caps text-on-surface-variant group-focus-within:text-secondary transition-colors">EMAIL ADDRESS</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-on-surface focus:ring-0 focus:border-secondary placeholder:text-on-surface-variant/40 transition-all font-body-md" placeholder="email@example.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group relative">
+<label class="font-label-caps text-on-surface-variant group-focus-within:text-secondary transition-colors">DATE</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-on-surface focus:ring-0 focus:border-secondary transition-all font-body-md [color-scheme:dark]" type="date"/>
+</div>
+<div class="group relative">
+<label class="font-label-caps text-on-surface-variant group-focus-within:text-secondary transition-colors">TIME</label>
+<select class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-on-surface focus:ring-0 focus:border-secondary transition-all font-body-md">
+<option class="bg-background">18:00</option>
+<option class="bg-background">19:00</option>
+<option class="bg-background">20:00</option>
+<option class="bg-background">21:00</option>
+<option class="bg-background">22:00</option>
+</select>
+</div>
+<div class="group relative">
+<label class="font-label-caps text-on-surface-variant group-focus-within:text-secondary transition-colors">GUESTS</label>
+<select class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-on-surface focus:ring-0 focus:border-secondary transition-all font-body-md">
+<option class="bg-background">1 Guest</option>
+<option class="bg-background">2 Guests</option>
+<option class="bg-background">4 Guests</option>
+<option class="bg-background">6 Guests</option>
+<option class="bg-background">8 Guests</option>
+</select>
+</div>
+</div>
+<div class="group relative">
+<label class="font-label-caps text-on-surface-variant group-focus-within:text-secondary transition-colors">SPECIAL REQUESTS</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-on-surface focus:ring-0 focus:border-secondary placeholder:text-on-surface-variant/40 transition-all font-body-md resize-none" placeholder="Tell us about any allergies or celebrations" rows="2"></textarea>
+</div>
+<button class="w-full bg-secondary text-background py-5 font-label-caps tracking-[0.2em] hover:bg-secondary-fixed transition-colors duration-300" type="submit">
+                            CONFIRM RESERVATION
+                        </button>
+</form>
+</div>
+<!-- Right: Contact & Map -->
+<div class="space-y-16">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<div class="space-y-6">
+<span class="font-label-caps text-secondary">FIND US</span>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<div>
+<p class="font-body-md text-on-surface">Pomorska 1</p>
+<p class="font-body-md text-on-surface">50-218 Wrocław, Poland</p>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<span class="font-label-caps text-secondary">SAY HELLO</span>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">call</span>
+<p class="font-body-md text-on-surface">+48 71 123 45 67</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">mail</span>
+<p class="font-body-md text-on-surface">hello@lationabr.pl</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Map Placeholder -->
+<div class="relative w-full aspect-square md:aspect-video rounded-lg overflow-hidden group">
+<div class="absolute inset-0 bg-surface-container-high animate-pulse"></div>
+<img class="absolute inset-0 w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700" data-alt="A stylized, architectural map illustration of Wrocław's city center near the Odra river, featuring Pomorska 1. The map uses a sophisticated dark navy and gold color palette, with elegant linework and minimalist iconography. Soft ambient lighting effects highlight the location, maintaining a premium, cinematic feel consistent with the wine bar's branding." data-location="Wrocław" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb6211f9CCjmjLXEE1v4U4FvKJMVOvU6NojoWL36uhCs5XB2Ij2QbLu93MG_lqJ79IsitvMYbNy1_jU80s1Ye093UL7O9DVHnLtaTsWhd3r0CrvkS2hZkUhDrr5pX7ItyjYVdGLsS5Dbh0U5cSUg0Cghmz6rgXPSB17uNo0sJzyzBWdc8Bn3T-psTfznF-ZGTw-LjArTlZ_069z9lEC_NRrwd8tXNN3_Hu91t9BsiN0FVSPaBUk5TXIgdCvq2lMeF4DZWn8c0NpeI"/>
+<div class="absolute inset-0 border border-secondary/20 rounded-lg pointer-events-none"></div>
+<!-- Map Marker Mockup -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+<div class="bg-secondary text-background px-4 py-2 font-label-caps text-[10px] rounded mb-2 shadow-xl whitespace-nowrap">LATIONABR</div>
+<div class="w-4 h-4 bg-secondary rounded-full border-4 border-background animate-bounce"></div>
+</div>
+</div>
+<div class="space-y-4">
+<span class="font-label-caps text-secondary">OPENING HOURS</span>
+<div class="grid grid-cols-2 gap-x-8 gap-y-2 border-t border-outline-variant/30 pt-4">
+<p class="font-body-md text-on-surface-variant">Mon - Thu</p>
+<p class="font-body-md text-on-surface text-right">17:00 - 00:00</p>
+<p class="font-body-md text-on-surface-variant">Fri - Sat</p>
+<p class="font-body-md text-on-surface text-right">17:00 - 02:00</p>
+<p class="font-body-md text-on-surface-variant">Sunday</p>
+<p class="font-body-md text-on-surface text-right">Closed</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap bg-surface-container-lowest border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-desktop gap-gutter max-w-container-max mx-auto">
+<div class="space-y-6">
+<div class="font-display-lg text-display-lg text-secondary italic">Lationabr</div>
+<p class="max-w-xs font-body-md text-on-surface-variant/80">A haven of sensory delights where the rhythm of Latin passion meets European precision.</p>
+</div>
+<div class="flex flex-wrap gap-x-16 gap-y-8">
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-secondary/60">LINKS</span>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Careers</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Privacy Policy</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Contact Us</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-secondary/60">SOCIAL</span>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Instagram</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Facebook</a>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop mt-20">
+<p class="font-body-md text-on-surface-variant/40 text-sm">© 2024 Lationabr Wrocław. All rights reserved.</p>
+</div>
+</footer>
+<!-- Persistent Floating Reservation Button -->
+<button class="fixed bottom-margin-desktop right-margin-desktop w-16 h-16 bg-secondary text-background rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all z-[60]">
+<span class="material-symbols-outlined text-[32px]">calendar_month</span>
+</button>
+<script>
+        // Simple scroll effect for Nav
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2');
+                nav.classList.remove('py-unit');
+            } else {
+                nav.classList.remove('py-2');
+                nav.classList.add('py-unit');
+            }
+        });
+
+        // Form submission micro-interaction
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = 'BOOKING IN...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerText = 'SUCCESS';
+                btn.classList.replace('bg-secondary', 'bg-terracotta-accent');
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.classList.replace('bg-terracotta-accent', 'bg-secondary');
+                    btn.disabled = false;
+                    e.target.reset();
+                }, 3000);
+            }, 1500);
+        });
+    </script>
+</body></html>

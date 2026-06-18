@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | LATIONABAR</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#2d1604",
+                        "surface-container-lowest": "#050d22",
+                        "on-primary-fixed": "#001f28",
+                        "inverse-surface": "#dae2ff",
+                        "surface-bright": "#31394f",
+                        "deep-slate": "#1A1F2B",
+                        "background": "#0a1328",
+                        "on-secondary-container": "#342800",
+                        "on-surface-variant": "#c2c7ca",
+                        "surface-container-high": "#21293f",
+                        "primary-container": "#88a5b1",
+                        "error-container": "#93000a",
+                        "on-tertiary-container": "#4c311c",
+                        "surface-container-low": "#131b30",
+                        "surface-dim": "#0a1328",
+                        "on-primary": "#17343e",
+                        "on-primary-container": "#1e3b45",
+                        "on-secondary": "#3c2f00",
+                        "on-primary-fixed-variant": "#2f4b55",
+                        "secondary-fixed": "#ffe088",
+                        "tertiary": "#e9bea1",
+                        "terracotta-accent": "#A35C44",
+                        "surface": "#0a1328",
+                        "surface-variant": "#2c344b",
+                        "tertiary-fixed": "#ffdcc5",
+                        "surface-container": "#171f34",
+                        "surface-container-highest": "#2c344b",
+                        "tertiary-container": "#c0987d",
+                        "on-tertiary": "#452a16",
+                        "primary-fixed-dim": "#aecbd8",
+                        "on-secondary-fixed-variant": "#574500",
+                        "tertiary-fixed-dim": "#e9bea1",
+                        "soft-ivory": "#F8F8F8",
+                        "outline": "#8c9295",
+                        "inverse-on-surface": "#283046",
+                        "on-error": "#690005",
+                        "on-secondary-fixed": "#241a00",
+                        "secondary": "#e9c349",
+                        "inverse-primary": "#46626d",
+                        "on-surface": "#dae2ff",
+                        "error": "#ffb4ab",
+                        "on-background": "#dae2ff",
+                        "secondary-fixed-dim": "#e9c349",
+                        "primary-fixed": "#c9e7f4",
+                        "on-error-container": "#ffdad6",
+                        "surface-tint": "#aecbd8",
+                        "secondary-container": "#af8d11",
+                        "primary": "#aecbd8",
+                        "on-tertiary-fixed-variant": "#5e402a",
+                        "outline-variant": "#42484a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "120px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Montserrat"],
+                        "label-caps": ["Montserrat"],
+                        "headline-md": ["Playfair Display"],
+                        "body-lg": ["Montserrat"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "300"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .gallery-image-container {
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+        }
+        .gallery-image-container img {
+            transition: transform 0.8s cubic-bezier(0.2, 0, 0.2, 1);
+        }
+        .gallery-image-container:hover img {
+            transform: scale(1.05);
+        }
+        .caption-overlay {
+            background: linear-gradient(to top, rgba(10, 19, 40, 0.9) 0%, rgba(10, 19, 40, 0) 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .gallery-image-container:hover .caption-overlay {
+            opacity: 1;
+        }
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 16px;
+        }
+        @media (min-width: 768px) {
+            .masonry-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+        }
+        @media (min-width: 1024px) {
+            .masonry-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050d22;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #e9c349;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary/30 selection:text-secondary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface-dim/80 dark:bg-surface-dim/80 glass-nav border-b border-outline-variant/30 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4">
+<button class="flex items-center text-primary dark:text-primary-fixed-dim active:opacity-70 active:scale-95 duration-200" id="menu-toggle">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="text-headline-sm font-headline-sm tracking-widest text-secondary dark:text-secondary-fixed">
+            LATIONABAR
+        </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#">HOME</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#">MENU</a>
+<a class="text-label-caps font-label-caps text-secondary font-bold" href="#">GALLERY</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#">DRINKS</a>
+</div>
+<button class="text-label-caps font-label-caps px-6 py-2 border border-secondary text-secondary hover:bg-secondary hover:text-background transition-all duration-300">
+            BOOK
+        </button>
+</header>
+<!-- NavigationDrawer Overlay -->
+<div class="fixed inset-0 bg-black/60 z-[55] opacity-0 pointer-events-none transition-opacity duration-300" id="drawer-overlay"></div>
+<!-- NavigationDrawer -->
+<aside class="fixed inset-y-0 left-0 w-80 z-[60] bg-surface-container-lowest dark:bg-surface-container-lowest border-r border-outline-variant/20 shadow-2xl -translate-x-full transition-transform duration-500 ease-in-out flex flex-col p-8 gap-6" id="drawer">
+<div class="text-headline-md font-headline-md text-secondary dark:text-secondary-fixed pb-8">
+            LATIONABAR
+        </div>
+<nav class="flex flex-col gap-4">
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-on-surface-variant pl-4 py-2 hover:bg-surface-variant transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-label-caps font-label-caps">Home</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-on-surface-variant pl-4 py-2 hover:bg-surface-variant transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span class="text-label-caps font-label-caps">Menu</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-on-surface-variant pl-4 py-2 hover:bg-surface-variant transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined">local_bar</span>
+<span class="text-label-caps font-label-caps">Drinks</span>
+</a>
+<a class="flex items-center gap-4 text-secondary dark:text-secondary-fixed font-bold border-l-2 border-secondary pl-4 py-2 bg-surface-variant/30 rounded-r-lg" href="#">
+<span class="material-symbols-outlined">photo_library</span>
+<span class="text-label-caps font-label-caps">Gallery</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant dark:text-on-surface-variant pl-4 py-2 hover:bg-surface-variant transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined">event_available</span>
+<span class="text-label-caps font-label-caps">Reservations</span>
+</a>
+</nav>
+<div class="mt-auto pt-8 border-t border-outline-variant/10">
+<p class="text-label-caps font-label-caps text-on-surface-variant/60">WROCŁAW, PL</p>
+</div>
+</aside>
+<main class="pt-32 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Gallery Header -->
+<div class="mb-16 text-center md:text-left">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-soft-ivory mb-4">The Atmosphere</h1>
+<div class="w-24 h-1 bg-secondary mx-auto md:mx-0 mb-8"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">A curated visual journey through our intimate interiors, sun-drenched terrace, and the meticulous details that define the Lationabar experience.</p>
+</div>
+<!-- Masonry / Bento Grid Gallery -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-6">
+<!-- Large Focus: Interior Atmosphere -->
+<div class="md:col-span-8 gallery-image-container group">
+<img alt="Lationabar Interior Atmosphere" class="w-full h-[400px] md:h-[600px] object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLt64-xKmKMqfsojWxS7D8yDGVz5CqxIW3DB-AC1mo0X46-Z85BaL45c5AqaJsaZ9JDJJ34CykvhdrUUuukHRjVWcHYu1uVTZFSQdEdqozQCVDsQNm2ARKfUZ0aiPj9x_S-R9o0HcGwNZP13eyD0B9_73lvwvCbvP9JCkP1S3fGNbn0hZ1nOKBHfk8b6oHv4X4s6vtLhWceqP8LteblxaIIubCWK3E5mqJfQCVl4_MsNKPCjnaZVCiR2gA"/>
+<div class="absolute inset-0 caption-overlay flex items-end p-8">
+<div>
+<p class="text-label-caps font-label-caps text-secondary mb-2">INTERIORS</p>
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Golden Hour Reflections</h3>
+<p class="font-body-md text-on-surface-variant mt-2">Warm timbers and soft lighting create the perfect evening sanctuary.</p>
+</div>
+</div>
+</div>
+<!-- Detail: Michelin Selection -->
+<div class="md:col-span-4 gallery-image-container group">
+<img alt="Michelin Guide Selection Teaser" class="w-full h-[400px] md:h-[600px] object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLt-dvh3FtBGgN2m58MrfeAFB31QvrcE_W1vYlUyaEJ9XIZ0tVNvbrsgw8sNcD_AMBdl8whQzoJMzMxsgNEIAc6UoIhV-bb8IieQX_8EMECd0QdgF1SnGZonQXFyQxxnL_fljeLZMo5JunfiWuvu-PMoL4oTPmZi62zzTEW-Bbx2wQNOb6qVC0UGCOan4USz49GjCT1uRMU8WtKKgcdcwB8R6bpmm8ZFCYFkbtSohU1pLVhyEHghayFeCLk"/>
+<div class="absolute inset-0 caption-overlay flex items-end p-8">
+<div>
+<p class="text-label-caps font-label-caps text-secondary mb-2">ACCOLADES</p>
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Michelin Selection 2026</h3>
+<p class="font-body-md text-on-surface-variant mt-2">Recognized for our dedication to excellence and local flavors.</p>
+</div>
+</div>
+</div>
+<!-- Detail: Premium Bottle -->
+<div class="md:col-span-4 gallery-image-container group">
+<img alt="Premium Armagnac Millesime 1992" class="w-full h-[450px] object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLtHhKmVugiZ6deU9Axv3maMAIf7AGLMmImzMP9pGzOBnPQuW1M6ZszMwv9X3aMoUgvJ7uxJXBCdPKdhj7WGh74cSpR6CCrlQU5Y2kMLpdENUDRlWyKAgGuNNxeUDk_y8vUf5tNoM7K2rz-foyFzB2ID_DlZz4jDLJB4UJfYMwisUVyId1gYKc0g7gW089AohQyqZwzL6-D45hQfHSc0fsqvehHdBl0y3swbcGgmWtmOlRxFQlut3fEfew"/>
+<div class="absolute inset-0 caption-overlay flex items-end p-8">
+<div>
+<p class="text-label-caps font-label-caps text-secondary mb-2">VINTAGE</p>
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Armagnac Millésime 1992</h3>
+<p class="font-body-md text-on-surface-variant mt-2">Rarity and heritage, poured by the glass.</p>
+</div>
+</div>
+</div>
+<!-- Detail: Terrace View -->
+<div class="md:col-span-8 gallery-image-container group">
+<img alt="Lationabar Terrace at Dusk" class="w-full h-[450px] object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLs0ySN8cxNRdXenqojPpjvnerIHPDEvDuIABdrSWV0Iapuq-qvFt9uiZNzPLlY1kn8E2zAT9yi1mp7LnqiVwNMA9jxLjzs_rxNRKCwu3O9IJqUcPDIgddI9XnyvGBHxQpfFF6X5VE2BqWLA-frZsoW28xzxQPKDlJndP3H6wS2c3WfkgQHd7E5yyQ9IQBKOewjGqdoCdADDutkWG6FScPL0XJrDMpRVK5DWBeew2rMDYnRsASAs7nRyGZA"/>
+<div class="absolute inset-0 caption-overlay flex items-end p-8">
+<div>
+<p class="text-label-caps font-label-caps text-secondary mb-2">EXTERIORS</p>
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Riverside Terrace</h3>
+<p class="font-body-md text-on-surface-variant mt-2">Unmatched views of Wrocław's historic bridges under the night sky.</p>
+</div>
+</div>
+</div>
+<!-- Detail: Table Setting -->
+<div class="md:col-span-6 gallery-image-container group">
+<img alt="Elegant Table Setting with Moet Chandon" class="w-full h-[400px] object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLu5qazjssrpRzkLspis2-MhroYwfna4YZkpqqzfK0W78pHuC6TSvc1JeUfzPv0uSUxZjIcEporGO6ntAik3Pl8xgZrXxUvCZrJj2jw9aYmvtHRGcUKiF3blOd1_6D__TaFW1b_VIwhnBLeA8Ns2ofIIVsB4uDZmb1WT2uTY4tVIAVtMThrdpyuWjCjh5hjU-VzsQggy5DDE_XiZitX41Qnywv3Or0tgv3UFgbY1mVzLVDFsAnIO_VqazFs"/>
+<div class="absolute inset-0 caption-overlay flex items-end p-8">
+<div>
+<p class="text-label-caps font-label-caps text-secondary mb-2">HOSPITALITY</p>
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">The Art of the Table</h3>
+<p class="font-body-md text-on-surface-variant mt-2">Crisp linens and chilled champagne await your arrival.</p>
+</div>
+</div>
+</div>
+<!-- Detail: Wine Racks -->
+<div class="md:col-span-6 gallery-image-container group">
+<img alt="Artistic Wine Rack Display" class="w-full h-[400px] object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvyFdwSGML1fTcpqcoulaHrv6K7EdfjJ8ubUeQhGY7fluKElJPDR_sIO50VKW6hddgwjNzz_r0dwTZpktxmpMG3ZaZk3_kC17wN8gaGAevoY4MXuxXzP7xKM64Ync9z94DtDci4kmPyA0mcQ6hs_mROixkCS3beDcmHBo_NqNdRdxYAnCa7-WnnCJD9RabKtEgHjM2jKQ-rDJ1SRg13QBgvxTk60ME0TEqHMlh3HEKxiZE9oiWwmojlX2k"/>
+<div class="absolute inset-0 caption-overlay flex items-end p-8">
+<div>
+<p class="text-label-caps font-label-caps text-secondary mb-2">CURATION</p>
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Our Library of Flavors</h3>
+<p class="font-body-md text-on-surface-variant mt-2">Over 300 labels meticulously selected from across Europe.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Atmospheric Quote -->
+<div class="mt-section-gap text-center max-w-4xl mx-auto border-y border-outline-variant/10 py-16">
+<span class="material-symbols-outlined text-secondary text-5xl mb-6">format_quote</span>
+<blockquote class="font-headline-md italic text-soft-ivory text-2xl md:text-4xl mb-8 leading-relaxed">
+                "Wine is the only artwork you can drink, and here, every pour tells a story of the soil and the sun."
+            </blockquote>
+<p class="text-label-caps font-label-caps tracking-[0.3em] text-secondary">MARCIN — HEAD SOMMELIER</p>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-xl bg-surface-container-low dark:bg-surface-container-low border-t border-outline-variant/10">
+<div class="flex flex-col items-center text-center gap-8 py-12 px-margin-mobile">
+<div class="text-headline-sm font-headline-sm text-secondary dark:text-secondary-fixed mb-4">LATIONABAR</div>
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all" href="#">INSTAGRAM</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all" href="#">FACEBOOK</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all" href="#">PRIVACY POLICY</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-primary transition-all" href="#">CONTACT</a>
+</div>
+<div class="text-body-md font-body-md text-on-surface-variant/60 max-w-md">
+                BULWAR TADEUSZA KULCZYŃSKIEGO, 50-137 WROCŁAW<br/>
+                OPEN DAILY: 16:00 — 02:00
+            </div>
+<div class="text-label-caps font-label-caps text-on-surface-variant/40 mt-4">
+                © 2024 LATIONABAR WROCŁAW. ALL RIGHTS RESERVED.
+            </div>
+</div>
+</footer>
+<!-- Persistent Reservation FAB -->
+<button class="fixed bottom-8 right-8 z-[70] w-14 h-14 bg-secondary text-background rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 group">
+<span class="material-symbols-outlined">event</span>
+<span class="absolute right-16 bg-secondary text-background px-4 py-2 rounded-lg text-label-caps font-label-caps opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">BOOK A TABLE</span>
+</button>
+<script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const drawer = document.getElementById('drawer');
+        const overlay = document.getElementById('drawer-overlay');
+
+        function toggleDrawer() {
+            const isOpen = drawer.classList.contains('translate-x-0');
+            if (isOpen) {
+                drawer.classList.remove('translate-x-0');
+                drawer.classList.add('-translate-x-full');
+                overlay.classList.add('opacity-0', 'pointer-events-none');
+                overlay.classList.remove('opacity-100');
+            } else {
+                drawer.classList.add('translate-x-0');
+                drawer.classList.remove('-translate-x-full');
+                overlay.classList.remove('opacity-0', 'pointer-events-none');
+                overlay.classList.add('opacity-100');
+            }
+        }
+
+        menuToggle.addEventListener('click', toggleDrawer);
+        overlay.addEventListener('click', toggleDrawer);
+
+        // Header glass transition on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-3', 'shadow-xl');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.remove('py-3', 'shadow-xl');
+                header.classList.add('py-4');
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lationabr | Culinary Art</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#0a1328",
+                    "inverse-on-surface": "#283046",
+                    "on-secondary-fixed-variant": "#574500",
+                    "primary": "#aecbd8",
+                    "inverse-surface": "#dae2ff",
+                    "surface-container-highest": "#2c344b",
+                    "secondary": "#e9c349",
+                    "on-background": "#dae2ff",
+                    "error-container": "#93000a",
+                    "surface-container-lowest": "#050d22",
+                    "on-tertiary-fixed": "#2d1604",
+                    "on-secondary-container": "#342800",
+                    "on-tertiary-container": "#4c311c",
+                    "secondary-fixed": "#ffe088",
+                    "secondary-container": "#af8d11",
+                    "tertiary": "#e9bea1",
+                    "on-primary-container": "#1e3b45",
+                    "surface-bright": "#31394f",
+                    "surface-variant": "#2c344b",
+                    "inverse-primary": "#46626d",
+                    "primary-container": "#88a5b1",
+                    "on-primary": "#17343e",
+                    "terracotta-accent": "#A35C44",
+                    "tertiary-fixed": "#ffdcc5",
+                    "surface-dim": "#0a1328",
+                    "on-primary-fixed-variant": "#2f4b55",
+                    "primary-fixed": "#c9e7f4",
+                    "outline": "#8c9295",
+                    "on-tertiary": "#452a16",
+                    "on-surface": "#dae2ff",
+                    "soft-ivory": "#F8F8F8",
+                    "on-primary-fixed": "#001f28",
+                    "outline-variant": "#42484a",
+                    "surface-container-low": "#131b30",
+                    "surface-container": "#171f34",
+                    "on-secondary": "#3c2f00",
+                    "on-surface-variant": "#c2c7ca",
+                    "deep-slate": "#1A1F2B",
+                    "surface-container-high": "#21293f",
+                    "on-error": "#690005",
+                    "tertiary-container": "#c0987d",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#e9bea1",
+                    "error": "#ffb4ab",
+                    "primary-fixed-dim": "#aecbd8",
+                    "on-secondary-fixed": "#241a00",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-tertiary-fixed-variant": "#5e402a",
+                    "surface-tint": "#aecbd8",
+                    "surface": "#0a1328"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "margin-desktop": "64px",
+                    "section-gap": "120px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Montserrat"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "headline-sm": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "label-caps": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "300"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0a1328;
+            color: #dae2ff;
+            scroll-behavior: smooth;
+        }
+        .glass-nav {
+            background: rgba(10, 19, 40, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .menu-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(233, 195, 73, 0.2), transparent);
+            width: 100%;
+        }
+        .hover-lift {
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .nav-link-active {
+            color: #e9c349;
+            border-bottom: 2px solid #e9c349;
+            padding-bottom: 4px;
+        }
+    </style>
+</head>
+<body class="font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed w-full top-0 left-0 z-50 border-b border-outline-variant/30 bg-background/80 backdrop-blur-xl">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-secondary uppercase tracking-tighter">
+                Lationabr
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">The Experience</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Wine Menu</a>
+<a class="font-body-md text-body-md tracking-widest text-secondary border-b-2 border-secondary pb-1" href="#">Spirit List</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Private Events</a>
+<a class="font-body-md text-body-md tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Gallery</a>
+</div>
+<button class="px-8 py-2 border border-secondary text-secondary font-label-caps uppercase text-label-caps hover:bg-secondary hover:text-background transition-all duration-300 scale-95 active:duration-75">
+                Book Now
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-section-gap">
+<!-- Hero Section -->
+<header class="px-margin-desktop max-w-container-max mx-auto mb-20">
+<div class="flex flex-col md:flex-row justify-between items-end gap-gutter">
+<div class="max-w-2xl">
+<span class="font-label-caps text-label-caps text-secondary uppercase block mb-4">Epicurean Journey</span>
+<h1 class="font-display-lg text-display-lg italic leading-tight">Culinary Art</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-6 max-w-lg">
+                        A dialogue between Iberian tradition and Latin passion. Our menu is a curated symphony of seasonal ingredients, fire-grilled precision, and the art of slow dining.
+                    </p>
+</div>
+<div class="hidden md:block text-right">
+<p class="font-label-caps text-label-caps text-secondary/50 mb-2">Service Hours</p>
+<p class="font-body-md text-body-md">Daily 18:00 — 01:00</p>
+</div>
+</div>
+</header>
+<!-- Featured Dish Section -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<div class="relative w-full h-[600px] overflow-hidden rounded-lg group">
+<img alt="Featured Dish at Lationabr" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AP1WRLtK9gTl8pkqL3Bd8KlXzCSjkhC4RlqqxmOCGt1I52EwcCR1FG6IPYHCjRv5NMlUc5W-qSwJYNb-4e4IGv3U4ZqHH947hOCKqWRUn4DRUCgDiTIGgA-KGJLklb-mMLG6wjbroO8JG5ghfotXm6Y5xhARCpXjm35JEsuXVk9fyXL9htmlCbGNKNk4blFbQTxp0g_BfBtv2kmSne_jzsP2mKkqKAqRqzf9K1Nm-Mtt9gPDw6blKyE_slNreS8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-12 left-12 max-w-xl">
+<div class="bg-secondary/10 backdrop-blur-md border border-secondary/20 p-8 rounded-lg">
+<span class="font-label-caps text-label-caps text-secondary uppercase block mb-2">Chef's Signature</span>
+<h2 class="font-headline-md text-headline-md text-white mb-4">Argentine Prime Ribeye</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                            45-day dry-aged beef, flame-seared over cherry wood, served with a chimichurri infused with 12 distinct herbs and sea salt from the Maras mines.
+                        </p>
+<div class="flex justify-between items-center">
+<span class="font-headline-sm text-headline-sm text-secondary font-serif italic">185 PLN</span>
+<div class="flex items-center gap-2 text-secondary/60">
+<span class="material-symbols-outlined text-[18px]">local_fire_department</span>
+<span class="font-label-caps text-[10px] uppercase">Wood-Fired</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Grid -->
+<section class="px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-16">
+<!-- Starters & Tapas (Column 1) -->
+<div class="md:col-span-5 space-y-12">
+<div class="mb-12">
+<h3 class="font-headline-md text-headline-md italic mb-2">Pequeños Bocados</h3>
+<div class="h-1 w-20 bg-secondary"></div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">Small plates designed for the start of the journey.</p>
+</div>
+<div class="space-y-10">
+<!-- Item -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-sm text-headline-sm group-hover:text-secondary transition-colors">Iberico Croquetas</h4>
+<span class="font-body-md text-secondary">42</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic">24-month Jamón Ibérico de Bellota, silky béchamel, roasted garlic aioli.</p>
+<div class="menu-divider mt-4 opacity-30"></div>
+</div>
+<!-- Item -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-sm text-headline-sm group-hover:text-secondary transition-colors">Octopus 'A Feira'</h4>
+<span class="font-body-md text-secondary">68</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic">Galician octopus, smoked pimentón de la Vera, saffron potato foam, arbequina oil.</p>
+<div class="menu-divider mt-4 opacity-30"></div>
+</div>
+<!-- Item -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-sm text-headline-sm group-hover:text-secondary transition-colors">Truffle Burrata</h4>
+<span class="font-body-md text-secondary">55</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic">Fresh burrata, black truffle honey, heirloom tomatoes, basil oil, toasted sourdough.</p>
+<div class="menu-divider mt-4 opacity-30"></div>
+</div>
+<!-- Item -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-sm text-headline-sm group-hover:text-secondary transition-colors">Scallop Ceviche</h4>
+<span class="font-body-md text-secondary">72</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic">Hand-dived scallops, leche de tigre, mango salsa, crispy plantain, coriander sprouts.</p>
+<div class="menu-divider mt-4 opacity-30"></div>
+</div>
+</div>
+</div>
+<!-- Spacer Column for Asymmetry -->
+<div class="hidden md:block md:col-span-1 border-l border-outline-variant/20"></div>
+<!-- Main Courses (Column 2) -->
+<div class="md:col-span-6 space-y-12">
+<div class="mb-12">
+<h3 class="font-headline-md text-headline-md italic mb-2">Platos Principales</h3>
+<div class="h-1 w-20 bg-secondary"></div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">The core of our heritage, crafted for the true connoisseur.</p>
+</div>
+<div class="space-y-10">
+<!-- Item -->
+<div class="group p-6 bg-surface-container-low/40 rounded-lg border border-transparent hover:border-secondary/20 hover:bg-surface-container-low transition-all">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-sm text-headline-sm group-hover:text-secondary transition-colors">Lobster &amp; Saffron Paella</h4>
+<span class="font-body-md text-secondary">210</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic mb-4">Bomba rice, whole Atlantic lobster, wild mussels, saffron threads, and traditional socarrat crust.</p>
+<span class="font-label-caps text-[10px] text-tertiary-container border border-tertiary-container/30 px-2 py-0.5 rounded uppercase">Signature Dish</span>
+</div>
+<!-- Item -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-sm text-headline-sm group-hover:text-secondary transition-colors">Suckling Pig Confat</h4>
+<span class="font-body-md text-secondary">115</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic">Slow-cooked for 18 hours, crisp crackling, apple and ginger purée, roasted baby carrots.</p>
+<div class="menu-divider mt-4 opacity-30"></div>
+</div>
+<!-- Item -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-sm text-headline-sm group-hover:text-secondary transition-colors">Cod 'Bacalao' Vizcaína</h4>
+<span class="font-body-md text-secondary">98</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic">Pan-seared Icelandic cod, red bell pepper and onion sauce, confit potatoes, black olive dust.</p>
+<div class="menu-divider mt-4 opacity-30"></div>
+</div>
+<!-- Item -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h4 class="font-headline-sm text-headline-sm group-hover:text-secondary transition-colors">Wild Mushroom Risotto</h4>
+<span class="font-body-md text-secondary">85</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic">Carnaroli rice, seasonal forest mushrooms, 24-month aged parmesan, white truffle oil.</p>
+<div class="menu-divider mt-4 opacity-30"></div>
+</div>
+</div>
+<!-- Upsell / Note -->
+<div class="mt-16 p-8 border-l-2 border-secondary bg-surface-container-lowest italic">
+<p class="font-body-md text-on-surface-variant">
+                            "We recommend a glass of our Vintage Rioja Reserva to accompany our wood-fired meat selections. Our Sommelier is at your disposal for curated pairings."
+                        </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Reservation Widget -->
+<button class="fixed bottom-margin-desktop right-margin-desktop w-16 h-16 bg-secondary text-background rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition-transform z-50">
+<span class="material-symbols-outlined text-[32px]">calendar_today</span>
+</button>
+<!-- Footer -->
+<footer class="w-full py-section-gap bg-surface-container-lowest border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-desktop gap-gutter max-w-container-max mx-auto">
+<div class="flex flex-col gap-6">
+<div class="font-display-lg text-display-lg text-secondary italic">
+                    Lationabr
+                </div>
+<p class="text-on-surface-variant max-w-xs font-body-md">
+                    Rynek 1, Wrocław<br/>
+                    Dolnośląskie, Poland
+                </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12 mt-10 md:mt-0">
+<div class="flex flex-col gap-4">
+<h5 class="font-label-caps text-secondary">Explore</h5>
+<a class="font-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Menu</a>
+<a class="font-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Wine</a>
+<a class="font-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Events</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-label-caps text-secondary">Company</h5>
+<a class="font-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">About Us</a>
+<a class="font-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Careers</a>
+<a class="font-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Contact</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-label-caps text-secondary">Connect</h5>
+<a class="font-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Instagram</a>
+<a class="font-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">Facebook</a>
+<a class="font-body-lg text-on-surface-variant hover:text-secondary transition-all" href="#">LinkedIn</a>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop mt-16 pt-8 border-t border-outline-variant/10 flex justify-between items-center text-on-surface-variant/50 text-[12px]">
+<span>© 2024 Lationabr Wrocław. All rights reserved.</span>
+<div class="flex gap-8">
+<a class="hover:text-secondary" href="#">Privacy Policy</a>
+<a class="hover:text-secondary" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll effect for navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-2xl', 'bg-background/95');
+            } else {
+                nav.classList.remove('shadow-2xl', 'bg-background/95');
+            }
+        });
+
+        // Add reveal animations on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.group, section h3, header h1').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body></html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LATIONABAR | Menu</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#2d1604",
+                    "surface-container-lowest": "#050d22",
+                    "on-primary-fixed": "#001f28",
+                    "inverse-surface": "#dae2ff",
+                    "surface-bright": "#31394f",
+                    "deep-slate": "#1A1F2B",
+                    "background": "#0a1328",
+                    "on-secondary-container": "#342800",
+                    "on-surface-variant": "#c2c7ca",
+                    "surface-container-high": "#21293f",
+                    "primary-container": "#88a5b1",
+                    "error-container": "#93000a",
+                    "on-tertiary-container": "#4c311c",
+                    "surface-container-low": "#131b30",
+                    "surface-dim": "#0a1328",
+                    "on-primary": "#17343e",
+                    "on-primary-container": "#1e3b45",
+                    "on-secondary": "#3c2f00",
+                    "on-primary-fixed-variant": "#2f4b55",
+                    "secondary-fixed": "#ffe088",
+                    "tertiary": "#e9bea1",
+                    "terracotta-accent": "#A35C44",
+                    "surface": "#0a1328",
+                    "surface-variant": "#2c344b",
+                    "tertiary-fixed": "#ffdcc5",
+                    "surface-container": "#171f34",
+                    "surface-container-highest": "#2c344b",
+                    "tertiary-container": "#c0987d",
+                    "on-tertiary": "#452a16",
+                    "primary-fixed-dim": "#aecbd8",
+                    "on-secondary-fixed-variant": "#574500",
+                    "tertiary-fixed-dim": "#e9bea1",
+                    "soft-ivory": "#F8F8F8",
+                    "outline": "#8c9295",
+                    "inverse-on-surface": "#283046",
+                    "on-error": "#690005",
+                    "on-secondary-fixed": "#241a00",
+                    "secondary": "#e9c349",
+                    "inverse-primary": "#46626d",
+                    "on-surface": "#dae2ff",
+                    "error": "#ffb4ab",
+                    "on-background": "#dae2ff",
+                    "secondary-fixed-dim": "#e9c349",
+                    "primary-fixed": "#c9e7f4",
+                    "on-error-container": "#ffdad6",
+                    "surface-tint": "#aecbd8",
+                    "secondary-container": "#af8d11",
+                    "primary": "#aecbd8",
+                    "on-tertiary-fixed-variant": "#5e402a",
+                    "outline-variant": "#42484a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "unit": "8px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Montserrat"],
+                    "label-caps": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "300"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        
+        .glass-nav {
+            background: rgba(10, 19, 40, 0.8);
+            backdrop-filter: blur(20px);
+        }
+
+        .menu-item-hover:hover .menu-price {
+            color: #e9c349;
+            transform: translateX(4px);
+        }
+
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .asymmetric-image {
+            clip-path: polygon(0 0, 100% 5%, 95% 100%, 5% 95%);
+        }
+
+        body {
+            background-color: #0a1328;
+            color: #dae2ff;
+            overflow-x: hidden;
+        }
+    </style>
+</head>
+<body class="font-body-md">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface-dim/80 dark:bg-surface-dim/80 backdrop-blur-xl border-b border-outline-variant/30 flex justify-between items-center px-margin-mobile py-4 lg:px-margin-desktop">
+<button class="text-primary dark:text-primary-fixed-dim p-2 hover:opacity-70 transition-opacity" id="menu-toggle">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="text-headline-sm font-headline-sm tracking-widest text-secondary dark:text-secondary-fixed">LATIONABAR</span>
+<button class="text-label-caps font-label-caps text-primary dark:text-primary-fixed-dim border border-secondary/50 px-4 py-1.5 rounded hover:bg-secondary hover:text-on-secondary transition-all active:scale-95 duration-200">BOOK</button>
+</nav>
+<!-- NavigationDrawer Overlay -->
+<div class="fixed inset-0 bg-background/80 backdrop-blur-md z-[55] hidden transition-opacity duration-300 opacity-0" id="drawer-overlay"></div>
+<!-- NavigationDrawer -->
+<aside class="fixed inset-y-0 left-0 w-80 z-[60] bg-surface-container-lowest dark:bg-surface-container-lowest border-r border-outline-variant/20 shadow-2xl flex flex-col p-8 gap-6 -translate-x-full transition-transform duration-300" id="nav-drawer">
+<div class="flex justify-between items-center mb-4">
+<span class="text-headline-md font-headline-md text-secondary dark:text-secondary-fixed">LATIONABAR</span>
+<button class="text-on-surface-variant" id="close-drawer">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-6">
+<a class="text-label-caps font-label-caps text-on-surface-variant dark:text-on-surface-variant pl-4 hover:bg-surface-variant dark:hover:bg-surface-variant/50 py-2 rounded transition-colors" href="#">Home</a>
+<a class="text-label-caps font-label-caps text-secondary dark:text-secondary-fixed font-bold border-l-2 border-secondary pl-4 translate-x-1 duration-300 py-2" href="#">Menu</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant dark:text-on-surface-variant pl-4 hover:bg-surface-variant dark:hover:bg-surface-variant/50 py-2 rounded transition-colors" href="#">Drinks</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant dark:text-on-surface-variant pl-4 hover:bg-surface-variant dark:hover:bg-surface-variant/50 py-2 rounded transition-colors" href="#">Gallery</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant dark:text-on-surface-variant pl-4 hover:bg-surface-variant dark:hover:bg-surface-variant/50 py-2 rounded transition-colors" href="#">Reservations</a>
+</nav>
+</aside>
+<!-- Hero Section -->
+<header class="relative h-[60vh] md:h-[70vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover opacity-40 scale-105" src="https://lh3.googleusercontent.com/aida/AP1WRLunpKI-khdoJuv6PAbk2uuljiDzJitODra5kQ3EJ7wNJzp3a37S7zm9RJjfwYqjjjWzVegphtaSdo2aC6R1LAPARJqfUhHgLrpLCEh_GGPjxhslGzKFWbzdbXn4U8RYTrfD72kCukH9q1_GfyAsgAQYEqYFNYQTuudf2GYw5IHIyhbItnq1ctyfHyW4MI34_Y45nfujQlZ_t0DULNNS7uRUn6PIIUl5Z_TBYfjjr_GHs0EJkPVMC02PCMA"/>
+<div class="absolute inset-0 bg-gradient-to-b from-background/80 via-transparent to-background"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile fade-in">
+<span class="text-label-caps font-label-caps text-secondary tracking-[0.3em] mb-4 block">EXPERIENCE</span>
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg text-soft-ivory">Culinary Art</h1>
+<div class="w-12 h-[1px] bg-secondary mx-auto mt-8 opacity-60"></div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop py-section-gap">
+<!-- Tapas & Starters Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center mb-section-gap">
+<div class="md:col-span-5 order-2 md:order-1">
+<h2 class="text-headline-md font-headline-md text-secondary mb-12">Tapas &amp; Starters</h2>
+<div class="space-y-10">
+<div class="menu-item-hover group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Jamón Ibérico de Bellota</h3>
+<span class="menu-price text-label-caps font-label-caps transition-all duration-300">28</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant italic">36-month cured acorn-fed ham, cristal bread, tomato rub.</p>
+</div>
+<div class="menu-item-hover group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Patatas Bravas 'Lationa'</h3>
+<span class="menu-price text-label-caps font-label-caps transition-all duration-300">14</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant italic">Triple-cooked potatoes, spicy smoked paprika oil, citrus aioli.</p>
+</div>
+<div class="menu-item-hover group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Gambas al Ajillo</h3>
+<span class="menu-price text-label-caps font-label-caps transition-all duration-300">22</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant italic">Wild-caught prawns, confit garlic, chili, sherry reduction.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-6 md:col-start-7 order-1 md:order-2 mb-12 md:mb-0">
+<div class="relative group overflow-hidden rounded-xl">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/AP1WRLsv42vS83BMfdGtq7wjZRDm3-sz92DNGgcHJMvZEVkgsuy_z6QzEzvRt_hiynVGQqgYpdbm_1sYeKaWmQD5GPfsM9ZPGlqdz8F_JhLDS-N39zan63WdRsucFdtK1nkckNHx2Jb-1CXkYHMokIeZQorRUJz3aebOu6UHexKMQ_PoTCsOEk3_gIKhTMjHLy7rEln31p2jU9PFCv4hzO6UDao2RUsdbvS8rEMuZffKl7n2CMcKDdBOYLi9KQ"/>
+<div class="absolute inset-0 border border-secondary/20 m-4 pointer-events-none"></div>
+</div>
+</div>
+</section>
+<!-- Main Courses Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center mb-section-gap">
+<div class="md:col-span-6 mb-12 md:mb-0">
+<div class="grid grid-cols-2 gap-4">
+<div class="pt-12">
+<img class="w-full h-80 object-cover rounded-lg shadow-xl" data-alt="Close-up of a perfectly grilled Argentine steak with a dark, caramelized crust, served on a dark stone plate with a sprig of rosemary and coarse sea salt. The lighting is moody and dramatic, focusing on the texture of the meat and the rich tones of the stone. Deep slate and gold accents dominate the visual field, reflecting a luxury dining atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqvRxPzRRJgW_jtDPlyBvbXRCEwXhfTvmI_MV8SolZCUOJRCcHZd4h1VIT1rG0uDW5Bj7ST4aIwERTNM-RMBD34h7vBUB7BCXJUrA3aYWUCzkUJR7O4lT2NozawBRwdSE2Q69JQCepADU2uayigk0PT6BWn3yHG8v1cEZIwLB7cvHyhcJ1OeDzo_vlIrv4Gma2atP5aLcNRzjnXcwz6MPq0I0Zbl6gswV5Lz8AZtouO7uqTvbTHNiMDcT9muuFAzcqYSViu8EIrNc"/>
+</div>
+<div>
+<img class="w-full h-80 object-cover rounded-lg shadow-xl" data-alt="A beautifully presented Chilean Sea Bass dish featuring a golden-seared fillet resting on a bed of vibrant green pea purée, garnished with edible micro-flowers and a drizzle of emerald herb oil. The shot is overhead, emphasizing the clean, artistic plating on a matte white ceramic dish. Soft, warm ambient lighting creates a sophisticated and welcoming mood consistent with a high-end wine bar aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSLYbUW3j_3FP5Ju4Fxm5gIrsX9DPLzUVMqvDoi2HVyUyghl7-hhB_XL0x9u1pRG0nY7q9KYbRs0XeM_GCEubp7x8CyUkOJWPoTC6DnfMes17nFkNfAEQbLbxdHnKbZqMKTvg_rdDYclDKPXTgLLDnA1giIMIsPinBTxEa-eMXw8wIBjOfVBEYbe7SSmJfNu6WFPqPtu0v3DVZL0bFJYcHDIOTpv7T4RLBAEsllPamC_4ZPZb-cufB7OwzTqTf3W3oEajsvGVf4Yk"/>
+</div>
+</div>
+</div>
+<div class="md:col-span-5 md:col-start-8">
+<h2 class="text-headline-md font-headline-md text-secondary mb-12 text-right">Main Courses</h2>
+<div class="space-y-10">
+<div class="menu-item-hover group text-right">
+<div class="flex flex-row-reverse justify-between items-baseline mb-2">
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Argentine Prime Ribeye</h3>
+<span class="menu-price text-label-caps font-label-caps transition-all duration-300">42</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant italic">Grass-fed beef, chimichurri rojo, smoked sea salt, roasted marrow.</p>
+</div>
+<div class="menu-item-hover group text-right">
+<div class="flex flex-row-reverse justify-between items-baseline mb-2">
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Lobster &amp; Saffron Paella</h3>
+<span class="menu-price text-label-caps font-label-caps transition-all duration-300">38</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant italic">Bomba rice, socarrat, blue lobster, saffron filaments, roasted pimientos.</p>
+</div>
+<div class="menu-item-hover group text-right">
+<div class="flex flex-row-reverse justify-between items-baseline mb-2">
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Iberian Pork Pluma</h3>
+<span class="menu-price text-label-caps font-label-caps transition-all duration-300">34</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant italic">Acorn-fed pork, truffle mash, honey-glazed baby carrots.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Desserts Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 order-2 md:order-1">
+<h2 class="text-headline-md font-headline-md text-secondary mb-12">Desserts</h2>
+<div class="space-y-10">
+<div class="menu-item-hover group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Chocolate Lava Cake</h3>
+<span class="menu-price text-label-caps font-label-caps transition-all duration-300">12</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant italic">Valrhona 70% chocolate, raspberry coulis, vanilla bean gelato.</p>
+</div>
+<div class="menu-item-hover group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="text-headline-sm font-headline-sm text-soft-ivory">Crema Catalana</h3>
+<span class="menu-price text-label-caps font-label-caps transition-all duration-300">10</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant italic">Traditional custard, caramelized sugar crust, hints of cinnamon &amp; lemon.</p>
+</div>
+</div>
+<div class="mt-20 border-t border-outline-variant/20 pt-8">
+<p class="text-label-caps font-label-caps text-on-surface-variant/60 leading-relaxed uppercase">
+                        All prices in Euros. Please inform our staff of any allergies. <br/>
+                        A 10% service charge will be added to your bill.
+                    </p>
+</div>
+</div>
+<div class="md:col-span-6 md:col-start-7 order-1 md:order-2 mb-12 md:mb-0">
+<div class="relative h-[500px]">
+<img alt="" class="asymmetric-image w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsigAxQIxisokO6LCOBVHH23wqmFMc5C3nUgBj4Fvqf8uHHf83WP8DwhzBL5csGN5ukwoJPe6DQ6zjUpfHVw1ekzvvaN3n3PnN1j0TTBGJItH43LvPYk_-vW3KT3o5f0HFFP6KZ8EHnXVSBa-lXSDdMC73ui-eniO47MzZ_uRhsI8sX6NeamYn7HOcwSxRm8j-9OStfi3KMPMe8Oz83aAXxnj7XLRdXWqlB0UnUTlwKFFZhOmL-2imfUoQ"/>
+<div class="absolute -bottom-8 -left-8 bg-surface-container-high p-8 hidden md:block">
+<p class="text-headline-sm font-headline-sm italic text-secondary">"The finale should be as memorable as the introduction."</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Reservation FAB -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-secondary text-on-secondary rounded-full flex items-center justify-center shadow-lg hover:scale-110 active:scale-95 transition-all z-40">
+<span class="material-symbols-outlined">event_available</span>
+</button>
+<!-- Footer -->
+<footer class="w-full rounded-t-xl bg-surface-container-low dark:bg-surface-container-low border-t border-outline-variant/10 flex flex-col items-center text-center gap-8 py-12 px-margin-mobile">
+<div class="text-headline-sm font-headline-sm text-secondary dark:text-secondary-fixed mb-4">LATIONABAR</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-label-caps font-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all" href="#">Instagram</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all" href="#">Facebook</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all" href="#">Privacy Policy</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-all" href="#">Contact</a>
+</div>
+<div class="text-body-md font-body-md text-on-surface dark:text-on-surface opacity-60">
+            © 2024 LATIONABAR WROCŁAW. ALL RIGHTS RESERVED.
+        </div>
+</footer>
+<script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const closeDrawer = document.getElementById('close-drawer');
+        const navDrawer = document.getElementById('nav-drawer');
+        const drawerOverlay = document.getElementById('drawer-overlay');
+
+        function toggleDrawer(isOpen) {
+            if (isOpen) {
+                navDrawer.classList.remove('-translate-x-full');
+                drawerOverlay.classList.remove('hidden');
+                setTimeout(() => {
+                    drawerOverlay.classList.remove('opacity-0');
+                    drawerOverlay.classList.add('opacity-100');
+                }, 10);
+                document.body.style.overflow = 'hidden';
+            } else {
+                navDrawer.classList.add('-translate-x-full');
+                drawerOverlay.classList.remove('opacity-100');
+                drawerOverlay.classList.add('opacity-0');
+                setTimeout(() => {
+                    drawerOverlay.classList.add('hidden');
+                }, 300);
+                document.body.style.overflow = '';
+            }
+        }
+
+        menuToggle.addEventListener('click', () => toggleDrawer(true));
+        closeDrawer.addEventListener('click', () => toggleDrawer(false));
+        drawerOverlay.addEventListener('click', () => toggleDrawer(false));
+
+        // Interaction for scroll - glassmorphism shift
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('glass-nav');
+                nav.classList.remove('bg-surface-dim/80');
+            } else {
+                nav.classList.remove('glass-nav');
+                nav.classList.add('bg-surface-dim/80');
+            }
+        });
+    </script>
+</body></html>

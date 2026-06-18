@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lationabr | Latin Soul &amp; Wrocław's Heart</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#0a1328",
+                      "inverse-on-surface": "#283046",
+                      "on-secondary-fixed-variant": "#574500",
+                      "primary": "#aecbd8",
+                      "inverse-surface": "#dae2ff",
+                      "surface-container-highest": "#2c344b",
+                      "secondary": "#e9c349",
+                      "on-background": "#dae2ff",
+                      "error-container": "#93000a",
+                      "surface-container-lowest": "#050d22",
+                      "on-tertiary-fixed": "#2d1604",
+                      "on-secondary-container": "#342800",
+                      "on-tertiary-container": "#4c311c",
+                      "secondary-fixed": "#ffe088",
+                      "secondary-container": "#af8d11",
+                      "tertiary": "#e9bea1",
+                      "on-primary-container": "#1e3b45",
+                      "surface-bright": "#31394f",
+                      "surface-variant": "#2c344b",
+                      "inverse-primary": "#46626d",
+                      "primary-container": "#88a5b1",
+                      "on-primary": "#17343e",
+                      "terracotta-accent": "#A35C44",
+                      "tertiary-fixed": "#ffdcc5",
+                      "surface-dim": "#0a1328",
+                      "on-primary-fixed-variant": "#2f4b55",
+                      "primary-fixed": "#c9e7f4",
+                      "outline": "#8c9295",
+                      "on-tertiary": "#452a16",
+                      "on-surface": "#dae2ff",
+                      "soft-ivory": "#F8F8F8",
+                      "on-primary-fixed": "#001f28",
+                      "outline-variant": "#42484a",
+                      "surface-container-low": "#131b30",
+                      "surface-container": "#171f34",
+                      "on-secondary": "#3c2f00",
+                      "on-surface-variant": "#c2c7ca",
+                      "deep-slate": "#1A1F2B",
+                      "surface-container-high": "#21293f",
+                      "on-error": "#690005",
+                      "tertiary-container": "#c0987d",
+                      "on-error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#e9bea1",
+                      "error": "#ffb4ab",
+                      "primary-fixed-dim": "#aecbd8",
+                      "on-secondary-fixed": "#241a00",
+                      "secondary-fixed-dim": "#e9c349",
+                      "on-tertiary-fixed-variant": "#5e402a",
+                      "surface-tint": "#aecbd8",
+                      "surface": "#0a1328"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "margin-mobile": "20px",
+                      "container-max": "1280px",
+                      "margin-desktop": "64px",
+                      "section-gap": "120px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-md": ["Montserrat"],
+                      "display-lg-mobile": ["Playfair Display"],
+                      "body-lg": ["Montserrat"],
+                      "headline-sm": ["Playfair Display"],
+                      "headline-md": ["Playfair Display"],
+                      "display-lg": ["Playfair Display"],
+                      "label-caps": ["Montserrat"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "300"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: #0a1328;
+            color: #dae2ff;
+            overflow-x: hidden;
+        }
+
+        .glass-nav {
+            background: rgba(10, 19, 40, 0.8);
+            backdrop-filter: blur(20px);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(10, 19, 40, 0.4), rgba(10, 19, 40, 0.95));
+        }
+
+        .parallax-section {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .asymmetric-image {
+            clip-path: polygon(0 0, 100% 5%, 100% 100%, 0 95%);
+        }
+
+        .hover-lift {
+            transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-8px);
+        }
+    </style>
+</head>
+<body class="font-body-md antialiased">
+<!-- TopNavBar -->
+<nav class="fixed w-full top-0 left-0 z-50 bg-background/80 backdrop-blur-xl border-b border-outline-variant/30 transition-all duration-500">
+<div class="flex justify-between items-center px-margin-desktop py-unit max-w-container-max mx-auto h-20">
+<div class="font-headline-md text-headline-md text-secondary uppercase tracking-tighter cursor-pointer">
+                Lationabr
+            </div>
+<div class="hidden md:flex items-center gap-gutter font-body-md text-body-md tracking-widest">
+<a class="text-secondary border-b-2 border-secondary pb-1 hover:text-secondary transition-colors duration-300" href="#">The Experience</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Wine Menu</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Spirit List</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Private Events</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Gallery</a>
+</div>
+<button class="border border-secondary text-secondary px-8 py-3 font-label-caps uppercase hover:bg-secondary hover:text-background transition-all duration-300 active:scale-95">
+                Book Now
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-[10s] hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida/AP1WRLtK9gTl8pkqL3Bd8KlXzCSjkhC4RlqqxmOCGt1I52EwcCR1FG6IPYHCjRv5NMlUc5W-qSwJYNb-4e4IGv3U4ZqHH947hOCKqWRUn4DRUCgDiTIGgA-KGJLklb-mMLG6wjbroO8JG5ghfotXm6Y5xhARCpXjm35JEsuXVk9fyXL9htmlCbGNKNk4blFbQTxp0g_BfBtv2kmSne_jzsP2mKkqKAqRqzf9K1Nm-Mtt9gPDw6blKyE_slNreS8')">
+</div>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-3xl">
+<p class="font-label-caps text-secondary mb-4 tracking-[0.3em] uppercase reveal">Est. 2024 • Wrocław</p>
+<h1 class="font-display-lg text-display-lg text-white mb-6 reveal">
+                    Lationabr: Where Latin Soul Meets <br/>Wrocław's Heart
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl reveal">
+                    An exquisite collection of wines, cocktails, and culinary delights in a moody, elegant setting. Experience the rhythm of hospitality.
+                </p>
+<div class="flex gap-gutter reveal">
+<button class="bg-secondary text-on-secondary-container px-10 py-4 font-label-caps hover:bg-secondary-fixed transition-colors duration-300">
+                        Explore Menu
+                    </button>
+<button class="border border-white/30 text-white px-10 py-4 font-label-caps hover:border-white transition-colors duration-300">
+                        Our Story
+                    </button>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce cursor-pointer">
+<span class="material-symbols-outlined text-secondary text-4xl">keyboard_double_arrow_down</span>
+</div>
+</header>
+<!-- A Sanctuary of Sabor & Style -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-7 reveal">
+<div class="relative group">
+<img alt="Interior of Lationabr" class="w-full h-[600px] object-cover asymmetric-image shadow-2xl transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AP1WRLs0ySN8cxNRdXenqojPpjvnerIHPDEvDuIABdrSWV0Iapuq-qvFt9uiZNzPLlY1kn8E2zAT9yi1mp7LnqiVwNMA9jxLjzs_rxNRKCwu3O9IJqUcPDIgddI9XnyvGBHxQpfFF6X5VE2BqWLA-frZsoW28xzxQPKDlJndP3H6wS2c3WfkgQHd7E5yyQ9IQBKOewjGqdoCdADDutkWG6FScPL0XJrDMpRVK5DWBeew2rMDYnRsASAs7nRyGZA"/>
+<div class="absolute -bottom-8 -right-8 w-64 h-64 border-t-2 border-l-2 border-secondary/20 hidden lg:block"></div>
+</div>
+</div>
+<div class="lg:col-span-5 lg:pl-12 reveal">
+<p class="font-label-caps text-secondary mb-4">Atmosphere</p>
+<h2 class="font-display-lg text-headline-md lg:text-display-lg mb-8 leading-tight">
+                    A Sanctuary of <br/><span class="italic font-normal">Sabor &amp; Style</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                    Designed for the discerning soul, Lationabr blends raw industrial textures with lush, Latin-inspired accents. Every corner tells a story of craftsmanship and curated comfort, where low light meets high spirits.
+                </p>
+<a class="group flex items-center gap-4 text-secondary font-label-caps" href="#">
+                    DISCOVER THE SPACE
+                    <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Signature Offerings -->
+<section class="bg-surface-container-lowest py-section-gap">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-24 reveal">
+<p class="font-label-caps text-secondary mb-4 uppercase">The Collection</p>
+<h2 class="font-display-lg text-display-lg italic">Signature Offerings</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<!-- Liquid Poetry -->
+<div class="reveal">
+<div class="relative overflow-hidden mb-8 h-[500px]">
+<img alt="Wine cellar selection" class="w-full h-full object-cover hover-lift" src="https://lh3.googleusercontent.com/aida/AP1WRLuN_ICQbVOZ_EKgFn0yA213aIo-fS2SxhoG-g4lghj9pM_fRVCJGYJahK9gJiG9LZjAJmemtLFgDmW6FDxP7jUbv5w-Qj_-B5QfP_ETIGDI_NMQUiRQxPaxvZxoJMvsvy3l_lWS1YNvi57OsnBOXlcU63UPwVx-z3V_r8SdNfnJSzgvjqBIXgKhNr9Lw7jK5WdbsLco-RBIIvgxh2mWzHfUEiyQ5M6oJVHTlF2ETuWVJj93g8WCd4hPQw"/>
+<div class="absolute inset-0 bg-background/20 group-hover:bg-background/0 transition-all"></div>
+</div>
+<div class="flex justify-between items-end mb-4">
+<h3 class="font-headline-md text-headline-md">Liquid Poetry</h3>
+<span class="font-headline-sm italic text-secondary">Wine &amp; Spirits</span>
+</div>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                        A masterfully curated cellar featuring rare vintages from Latin America and Europe's finest estates. From bold Malbecs to artisanal Mezcal cocktails, our liquid map is boundless.
+                    </p>
+</div>
+<!-- Culinary Delights -->
+<div class="reveal" style="transition-delay: 200ms;">
+<div class="relative overflow-hidden mb-8 h-[500px]">
+<img alt="Chef prepared dish" class="w-full h-full object-cover hover-lift" src="https://lh3.googleusercontent.com/aida/AP1WRLunpKI-khdoJuv6PAbk2uuljiDzJitODra5kQ3EJ7wNJzp3a37S7zm9RJjfwYqjjjWzVegphtaSdo2aC6R1LAPARJqfUhHgLrpLCEh_GGPjxhslGzKFWbzdbXn4U8RYTrfD72kCukH9q1_GfyAsgAQYEqYFNYQTuudf2GYw5IHIyhbItnq1ctyfHyW4MI34_Y45nfujQlZ_t0DULNNS7uRUn6PIIUl5Z_TBYfjjr_GHs0EJkPVMC02PCMA"/>
+<div class="absolute inset-0 bg-background/20 group-hover:bg-background/0 transition-all"></div>
+</div>
+<div class="flex justify-between items-end mb-4">
+<h3 class="font-headline-md text-headline-md">Culinary Delights</h3>
+<span class="font-headline-sm italic text-secondary">Tapas &amp; Mains</span>
+</div>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                        Elevated flavors that bridge continents. Small plates designed for sharing, featuring local Wrocław ingredients treated with traditional Latin techniques and spices.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Teaser -->
+<section class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center opacity-40" style="background-image: url('https://lh3.googleusercontent.com/aida/AP1WRLu5qazjssrpRzkLspis2-MhroYwfna4YZkpqqzfK0W78pHuC6TSvc1JeUfzPv0uSUxZjIcEporGO6ntAik3Pl8xgZrXxUvCZrJj2jw9aYmvtHRGcUKiF3blOd1_6D__TaFW1b_VIwhnBLeA8Ns2ofIIVsB4uDZmb1WT2uTY4tVIAVtMThrdpyuWjCjh5hjU-VzsQggy5DDE_XiZitX41Qnywv3Or0tgv3UFgbY1mVzLVDFsAnIO_VqazFs')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background"></div>
+</div>
+<div class="relative z-10 text-center px-margin-desktop reveal">
+<p class="font-label-caps text-secondary mb-6 tracking-widest">VISUAL VOYAGE</p>
+<h2 class="font-display-lg text-display-lg mb-10 leading-none">Immersive Moments</h2>
+<button class="group inline-flex items-center gap-6 border-b border-secondary pb-4 text-white font-headline-sm hover:text-secondary transition-colors">
+                View Full Gallery
+                <span class="material-symbols-outlined text-3xl group-hover:translate-x-4 transition-transform">trending_flat</span>
+</button>
+</div>
+</section>
+<!-- Persistent Reservation Widget -->
+<button class="fixed bottom-margin-desktop right-margin-desktop z-[60] bg-secondary text-background p-5 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+</button>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full py-section-gap border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-desktop gap-gutter max-w-container-max mx-auto">
+<div class="max-w-xs">
+<div class="font-display-lg text-display-lg text-secondary italic mb-6">Lationabr</div>
+<p class="font-body-md text-on-surface-variant mb-8">
+                    Ulica Świętego Antoniego, Wrocław.<br/>
+                    Authentic rhythm, curated luxury.
+                </p>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Instagram</a>
+<span class="text-outline">/</span>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Facebook</a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-20">
+<div>
+<h4 class="font-label-caps text-secondary mb-6">EXPLORE</h4>
+<ul class="space-y-4 font-body-lg text-on-surface-variant">
+<li><a class="hover:text-secondary underline decoration-secondary/30 transition-all" href="#">Menu</a></li>
+<li><a class="hover:text-secondary underline decoration-secondary/30 transition-all" href="#">Experience</a></li>
+<li><a class="hover:text-secondary underline decoration-secondary/30 transition-all" href="#">Events</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-secondary mb-6">OFFICE</h4>
+<ul class="space-y-4 font-body-lg text-on-surface-variant">
+<li><a class="hover:text-secondary underline decoration-secondary/30 transition-all" href="#">Contact Us</a></li>
+<li><a class="hover:text-secondary underline decoration-secondary/30 transition-all" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-secondary underline decoration-secondary/30 transition-all" href="#">Careers</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="px-margin-desktop max-w-container-max mx-auto mt-20 pt-8 border-t border-outline-variant/10 flex justify-between items-center">
+<p class="font-body-md text-on-surface-variant/50">© 2024 Lationabr Wrocław. All rights reserved.</p>
+<p class="font-body-md text-on-surface-variant/50">Curated by Latin Soul Collective</p>
+</div>
+</footer>
+<script>
+        // Reveal animations on scroll
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        // Trigger once on load
+        reveal();
+
+        // Navbar interaction
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('py-2', 'bg-background/95');
+                nav.classList.remove('py-unit');
+            } else {
+                nav.classList.remove('py-2', 'bg-background/95');
+                nav.classList.add('py-unit');
+            }
+        });
+    </script>
+</body></html>
