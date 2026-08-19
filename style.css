@@ -1,4 +1,4 @@
-:root{
+﻿:root{
   --bg:#050505;
   --bg-charcoal:#0A0A0A;
   --glass:rgba(255,255,255,0.04);
@@ -1214,6 +1214,7 @@ ul{list-style:none;}
 
 /* ---------- Location ---------- */
 .loc-grid{display:grid; grid-template-columns:1fr; gap:34px;}
+.loc-grid > div:last-child { margin-top: 40px; }
 @media(min-width:760px){.loc-grid{grid-template-columns:1fr 1fr;}}
 .loc-info dt{
   font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold);
@@ -1232,9 +1233,9 @@ ul{list-style:none;}
 .hours-table{width:100%; border-collapse:collapse;}
 .hours-table tr{border-bottom:1px solid rgba(255,255,255,0.08);}
 .hours-table tr:last-child{border-bottom:none;}
-.hours-table td{padding:12px 4px; font-size:14px;}
-.hours-table td:first-child{color:var(--text-secondary); text-transform:uppercase; letter-spacing:0.06em; font-size:12px;}
-.hours-table td:last-child{text-align:right; font-family:var(--font-serif); font-style:italic; color:var(--gold);}
+.hours-table td{padding:16px 6px; font-size:17px;}
+.hours-table td:first-child{color:var(--text-secondary); text-transform:uppercase; letter-spacing:0.06em; font-size:13px;}
+.hours-table td:last-child{text-align:right; font-family:var(--font-serif); font-style:italic; color:var(--gold); font-size:17px;}
 .map-placeholder{
   margin-top:24px;
   border:1px dashed var(--glass-border);
@@ -1256,3 +1257,37 @@ footer{padding:50px 6% 40px; text-align:center; position:relative; z-index:2;}
 .footer-bottom{color:rgba(255,255,255,0.35); font-size:11.5px; border-top:1px solid rgba(255,255,255,0.08); padding-top:20px; max-width:400px; margin:0 auto;}
 
 :focus-visible{outline:2px solid var(--gold); outline-offset:3px;}
+/* ── Google Maps embed ────────────────────────── */
+.map-embed {
+  margin-top: 24px;
+  position: relative;
+}
+.map-embed iframe {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid rgba(212,175,55,0.18);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+}
+.map-directions-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  padding: 10px 22px;
+  background: linear-gradient(135deg, #D4AF37 0%, #b8942e 100%);
+  color: #050505;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  border-radius: 50px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+  box-shadow: 0 4px 18px rgba(212,175,55,0.35);
+}
+.map-directions-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(212,175,55,0.55);
+  opacity: 0.92;
+}

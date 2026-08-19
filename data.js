@@ -110,11 +110,11 @@ const galleryData = [
    Use "Closed" as the hours value for closed days.
 ------------------------------------------------------------ */
 const hoursData = [
-  { day: "Monday",    hours: "17:00 - 00:00" },
-  { day: "Tuesday",   hours: "17:00 - 00:00" },
-  { day: "Wednesday", hours: "17:00 - 00:00" },
-  { day: "Thursday",  hours: "17:00 - 00:00" },
-  { day: "Friday",    hours: "17:00 - 03:00" },
-  { day: "Saturday",  hours: "17:00 - 03:00" },
-  { day: "Sunday",    hours: "Closed"         },
+  { day: "Monday",    hours: "20:00 - 05:00" },
+  { day: "Tuesday",   hours: "20:00 - 05:00" },
+  { day: "Wednesday", hours: "20:00 - 05:00" },
+  { day: "Thursday",  hours: "20:00 - 05:00" },
+  { day: "Friday",    hours: "20:00 - 06:30" },
+  { day: "Saturday",  hours: "20:00 - 06:30" },
+  { day: "Sunday",    hours: "20:00 - 06:30" },
 ];
