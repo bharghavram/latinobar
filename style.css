@@ -81,6 +81,9 @@ ul{list-style:none;}
 @media(max-width:899px){
   .panel{width:92%;padding:44px 22px;}
 }
+@media(max-width:480px){
+  .panel{width:94%;padding:32px 16px;}
+}
 
 .eyebrow{
   font-family:var(--font-body);
@@ -277,7 +280,7 @@ ul{list-style:none;}
   font-family:var(--font-display);
   font-weight:700;
   text-transform:uppercase;
-  font-size:clamp(52px,14vw,124px);
+  font-size:clamp(38px,14vw,124px);
   letter-spacing:0.02em;
   line-height:0.92;
   background:linear-gradient(180deg,#ffffff 0%, #f1e6c8 55%, var(--gold) 100%);
@@ -685,7 +688,10 @@ ul{list-style:none;}
     margin:0 -22px;
     padding-left:22px;
     padding-right:22px;
+    scrollbar-width:none; /* Firefox */
+    -webkit-overflow-scrolling:touch;
   }
+  .drinks-scroller::-webkit-scrollbar{display:none;}
   .drink-card{scroll-snap-align:start; flex:0 0 78%;}
 }
 .drink-card{
@@ -1290,4 +1296,12 @@ footer{padding:50px 6% 40px; text-align:center; position:relative; z-index:2;}
   transform: translateY(-2px);
   box-shadow: 0 8px 28px rgba(212,175,55,0.55);
   opacity: 0.92;
+}
+/* ── Custom Cursor ─────────────────────────────── */
+*, *::before, *::after {
+  cursor: url('public/cursor_32.png') 20 0, auto !important;
+}
+a, button, [role="button"], label, select, input, textarea,
+.menu-tab, .gallery-item, .social-row a, .map-directions-btn {
+  cursor: url('public/cursor_32.png') 20 0, pointer !important;
 }
